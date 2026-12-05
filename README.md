@@ -2,6 +2,8 @@
 
 A local-first CET-4 vocabulary quiz app built with Flutter.
 
+**Live demo:** https://weijuns.github.io/cet-practice/
+
 ## Goal
 
 - Cover the last three years of CET-4 papers: **2023.12 – 2026.06**, 3 sets per session, **18 sets**.
