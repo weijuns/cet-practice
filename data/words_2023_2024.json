@@ -1,0 +1,6809 @@
+{
+  "version": 1,
+  "papers": [
+    {
+      "id": "2023-12-1",
+      "label": "2023年12月第1套",
+      "items": [
+        {
+          "id": "2023-12-1-001",
+          "word": "novel",
+          "pos": "adj.",
+          "correct": "新颖的；新奇的",
+          "options": [
+            "新近的；最近的",
+            "稀奇的；古怪的",
+            "独特的；独有的",
+            "新颖的；新奇的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-002",
+          "word": "impact",
+          "pos": "n.",
+          "correct": "影响；作用",
+          "options": [
+            "印象；感想",
+            "影响；作用",
+            "反响；回应",
+            "后果；结果"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-003",
+          "word": "controversial",
+          "pos": "adj.",
+          "correct": "有争议的",
+          "options": [
+            "有争议的",
+            "有分歧的；引起分歧的",
+            "广受好评的",
+            "含糊不清的"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-004",
+          "word": "vigorous",
+          "pos": "adj.",
+          "correct": "剧烈的；精力充沛的",
+          "options": [
+            "有力的；强劲的",
+            "强烈的；激烈的",
+            "剧烈的；精力充沛的",
+            "活跃的；积极的"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-005",
+          "word": "moderate",
+          "pos": "adj.",
+          "correct": "适度的；中等的",
+          "options": [
+            "温和的；不激烈的",
+            "适度的；中等的",
+            "平稳的；稳定的",
+            "有限的；受限的"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-006",
+          "word": "participate",
+          "pos": "v.",
+          "correct": "参与；参加",
+          "options": [
+            "加入；加盟",
+            "参与；参加",
+            "出席；到场",
+            "协助；辅助"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-007",
+          "word": "contrary to",
+          "pos": "phr.",
+          "correct": "与…相反",
+          "options": [
+            "与…不同",
+            "除…之外",
+            "与…相比",
+            "与…相反"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-008",
+          "word": "longevity",
+          "pos": "n.",
+          "correct": "长寿；寿命",
+          "options": [
+            "活力；精力",
+            "衰老；老化",
+            "长寿；寿命",
+            "健康；健康状况"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-009",
+          "word": "adjust",
+          "pos": "v.",
+          "correct": "调整；校正",
+          "options": [
+            "调节；调控",
+            "适应；顺应",
+            "改变；变更",
+            "调整；校正"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-010",
+          "word": "limitation",
+          "pos": "n.",
+          "correct": "局限；限制",
+          "options": [
+            "约束；束缚",
+            "条件；状况",
+            "缺陷；不足之处",
+            "局限；限制"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-011",
+          "word": "indication",
+          "pos": "n.",
+          "correct": "迹象；指示",
+          "options": [
+            "象征；标志",
+            "证据；依据",
+            "迹象；指示",
+            "前提；假定"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-012",
+          "word": "dietary",
+          "pos": "adj.",
+          "correct": "饮食的",
+          "options": [
+            "营养的；滋养的",
+            "日常的；每天的",
+            "饮食的",
+            "医疗的；医学的"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-013",
+          "word": "species",
+          "pos": "n.",
+          "correct": "物种",
+          "options": [
+            "族群；种群",
+            "物种",
+            "品种；变种",
+            "种类；类别"
+          ],
+          "answerIndex": 1,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-014",
+          "word": "cope with",
+          "pos": "phr.",
+          "correct": "应对；处理",
+          "options": [
+            "抱怨；埋怨",
+            "忍受；承受",
+            "逃避；回避",
+            "应对；处理"
+          ],
+          "answerIndex": 3,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-015",
+          "word": "drought",
+          "pos": "n.",
+          "correct": "干旱；旱灾",
+          "options": [
+            "干旱；旱灾",
+            "高温；酷热",
+            "缺水；水源不足",
+            "少雨；降水稀少"
+          ],
+          "answerIndex": 0,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-016",
+          "word": "extinct",
+          "pos": "adj.",
+          "correct": "灭绝的；绝种的",
+          "options": [
+            "濒危的；濒临灭绝的",
+            "消失的；不复存在的",
+            "灭绝的；绝种的",
+            "稀有的；罕见的"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-017",
+          "word": "access",
+          "pos": "n.",
+          "correct": "获取；享用权",
+          "options": [
+            "供应；供给",
+            "分配；分发",
+            "获取；享用权",
+            "接触；接触机会"
+          ],
+          "answerIndex": 2,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-018",
+          "word": "yield",
+          "pos": "n.",
+          "correct": "产量；收益",
+          "options": [
+            "产量；收益",
+            "收成；收获",
+            "播种面积",
+            "产出；出产"
+          ],
+          "answerIndex": 0,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-019",
+          "word": "staple",
+          "pos": "n.",
+          "correct": "主食；基本食品",
+          "options": [
+            "主食；基本食品",
+            "副食；副食品",
+            "零食；小吃",
+            "调味品；佐料"
+          ],
+          "answerIndex": 0,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-020",
+          "word": "threshold",
+          "pos": "n.",
+          "correct": "临界点；门槛",
+          "options": [
+            "上限；最高限度",
+            "起点；开端",
+            "平均值；平均数",
+            "临界点；门槛"
+          ],
+          "answerIndex": 3,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-021",
+          "word": "adapt",
+          "pos": "v.",
+          "correct": "适应；使适应",
+          "options": [
+            "改变；变更",
+            "顺应；顺从",
+            "调整；调节",
+            "适应；使适应"
+          ],
+          "answerIndex": 3,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-022",
+          "word": "be confined to",
+          "pos": "phr.",
+          "correct": "局限于；限制在",
+          "options": [
+            "局限于；限制在",
+            "适用于；应用于",
+            "分布于；散布于",
+            "集中于；集中在"
+          ],
+          "answerIndex": 0,
+          "location": "Section B G段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-023",
+          "word": "vulnerable",
+          "pos": "adj.",
+          "correct": "脆弱的；易受伤害的",
+          "options": [
+            "易变的；不稳定的",
+            "无助的；无力自卫的",
+            "敏感的；易受影响的",
+            "脆弱的；易受伤害的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B I段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-024",
+          "word": "implement",
+          "pos": "v.",
+          "correct": "实施；执行",
+          "options": [
+            "修订；修改",
+            "制定；制订",
+            "推行；贯彻",
+            "实施；执行"
+          ],
+          "answerIndex": 3,
+          "location": "Section B K段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-025",
+          "word": "perceive",
+          "pos": "v.",
+          "correct": "认为；察觉",
+          "options": [
+            "推断；推论",
+            "承认；认可",
+            "认为；察觉",
+            "假设；假定"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-026",
+          "word": "status",
+          "pos": "n.",
+          "correct": "地位；身份",
+          "options": [
+            "等级；级别",
+            "地位；身份",
+            "声望；名望",
+            "职位；职务"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-027",
+          "word": "skip",
+          "pos": "v.",
+          "correct": "跳过；略过",
+          "options": [
+            "忽略；忽视",
+            "遗漏；漏掉",
+            "放弃；舍弃",
+            "跳过；略过"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-028",
+          "word": "work-life balance",
+          "pos": "phr.",
+          "correct": "工作与生活的平衡",
+          "options": [
+            "工作与生活的冲突",
+            "工作与生活的界限",
+            "工作与生活的平衡",
+            "工作与生活的协调"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-029",
+          "word": "at risk of",
+          "pos": "phr.",
+          "correct": "处于…危险中",
+          "options": [
+            "免受…影响",
+            "有…的可能",
+            "处于…危险中",
+            "处于…的边缘"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-030",
+          "word": "burnout",
+          "pos": "n.",
+          "correct": "精疲力竭；过度劳累",
+          "options": [
+            "沮丧；消沉",
+            "压力；紧张",
+            "失眠；睡不着",
+            "精疲力竭；过度劳累"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-031",
+          "word": "make the most of",
+          "pos": "phr.",
+          "correct": "充分利用",
+          "options": [
+            "合理利用",
+            "充分利用",
+            "部分利用",
+            "尽量节省"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-032",
+          "word": "think twice",
+          "pos": "phr.",
+          "correct": "三思；慎重考虑",
+          "options": [
+            "三思；慎重考虑",
+            "反复权衡",
+            "改变主意",
+            "犹豫不决"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-033",
+          "word": "consistently",
+          "pos": "adv.",
+          "correct": "一贯地；始终",
+          "options": [
+            "统一地；一致地",
+            "经常；常常",
+            "稳定地；持续地",
+            "一贯地；始终"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-034",
+          "word": "largely",
+          "pos": "adv.",
+          "correct": "主要地；大部分",
+          "options": [
+            "部分地；在一定程度上",
+            "仅仅；只不过",
+            "主要地；大部分",
+            "大体上；总体上"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-035",
+          "word": "determine",
+          "pos": "v.",
+          "correct": "确定；查明",
+          "options": [
+            "推断；推知",
+            "确定；查明",
+            "核实；查证",
+            "估算；估计"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-036",
+          "word": "be inclined to",
+          "pos": "phr.",
+          "correct": "倾向于；易于",
+          "options": [
+            "愿意；乐意",
+            "倾向于；易于",
+            "被迫；不得不",
+            "习惯于；适应于"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-037",
+          "word": "exhibit",
+          "pos": "v.",
+          "correct": "表现出；显示",
+          "options": [
+            "表现出；显示",
+            "展示；展现",
+            "流露；透露",
+            "呈现；显现"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-038",
+          "word": "morale",
+          "pos": "n.",
+          "correct": "士气；斗志",
+          "options": [
+            "情绪；心情",
+            "积极性；干劲",
+            "凝聚力；团结",
+            "士气；斗志"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-039",
+          "word": "manifest",
+          "pos": "v.",
+          "correct": "显现；表明",
+          "options": [
+            "显露；表露",
+            "暗示；暗指",
+            "证明；证实",
+            "显现；表明"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第6段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-040",
+          "word": "translate into",
+          "pos": "phr.",
+          "correct": "转化为；变成",
+          "options": [
+            "转化为；变成",
+            "换算成；折合",
+            "归因于；归于",
+            "转变为；转成"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第7段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-1-041",
+          "word": "diet",
+          "pos": "n.",
+          "correct": "饮食；日常食物",
+          "options": [
+            "食谱；菜谱",
+            "膳食；饭菜",
+            "营养；养分",
+            "饮食；日常食物"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-042",
+          "word": "nutrition",
+          "pos": "n.",
+          "correct": "营养；滋养",
+          "options": [
+            "滋养；滋补",
+            "消化；吸收",
+            "营养；滋养",
+            "养分；养料"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-043",
+          "word": "awareness",
+          "pos": "n.",
+          "correct": "意识；认识",
+          "options": [
+            "了解；知晓",
+            "关注；重视",
+            "警觉；警惕",
+            "意识；认识"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-044",
+          "word": "significance",
+          "pos": "n.",
+          "correct": "重要性；意义",
+          "options": [
+            "地位；分量",
+            "价值；作用",
+            "重要性；意义",
+            "影响；作用"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-045",
+          "word": "promote",
+          "pos": "v.",
+          "correct": "提倡；促进",
+          "options": [
+            "推动；推进",
+            "提倡；促进",
+            "宣传；宣扬",
+            "倡导；主张"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-046",
+          "word": "ensure",
+          "pos": "v.",
+          "correct": "确保；保证",
+          "options": [
+            "承诺；允诺",
+            "确认；核实",
+            "确保；保证",
+            "维护；保障"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-047",
+          "word": "well-being",
+          "pos": "n.",
+          "correct": "幸福；福祉",
+          "options": [
+            "安康；安乐",
+            "富足；富裕",
+            "幸福；福祉",
+            "幸福感；快乐"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-048",
+          "word": "initiative",
+          "pos": "n.",
+          "correct": "举措；倡议",
+          "options": [
+            "政策；方针",
+            "举措；倡议",
+            "行动；举动",
+            "方案；计划"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-049",
+          "word": "industry",
+          "pos": "n.",
+          "correct": "产业；工业",
+          "options": [
+            "产业；工业",
+            "企业；公司",
+            "制造业；生产",
+            "行业；业界"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-1-050",
+          "word": "essential",
+          "pos": "adj.",
+          "correct": "必不可少的；本质的",
+          "options": [
+            "首要的；首要地位",
+            "必不可少的；本质的",
+            "基本的；基础的",
+            "重要的；要紧的"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2023-12-2",
+      "label": "2023年12月第2套",
+      "items": [
+        {
+          "id": "2023-12-2-001",
+          "word": "productivity",
+          "pos": "n.",
+          "correct": "生产率；生产力",
+          "options": [
+            "生产效率；产能",
+            "工作产出；成果",
+            "生产率；生产力",
+            "生产能力；产能"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-002",
+          "word": "satisfaction",
+          "pos": "n.",
+          "correct": "满意；满足",
+          "options": [
+            "满足感；称心",
+            "欣慰；欣慰感",
+            "愉悦；愉快",
+            "满意；满足"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-003",
+          "word": "recruit",
+          "pos": "v.",
+          "correct": "招募；招收",
+          "options": [
+            "招募；招收",
+            "选用；录用",
+            "吸纳；吸收",
+            "招聘；聘用"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-004",
+          "word": "strengthen",
+          "pos": "v.",
+          "correct": "加强；增强",
+          "options": [
+            "巩固；夯实",
+            "强化；加固",
+            "加强；增强",
+            "提升；提高"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-005",
+          "word": "dissimilar",
+          "pos": "adj.",
+          "correct": "不同的；不相似的",
+          "options": [
+            "不同的；不相似的",
+            "相异的；有差异的",
+            "不一致的；不相符的",
+            "有别的；另一类的"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-006",
+          "word": "maintain",
+          "pos": "v.",
+          "correct": "保持；维持",
+          "options": [
+            "维持；维系",
+            "保留；保存",
+            "保持；维持",
+            "延续；持续"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-007",
+          "word": "psychological",
+          "pos": "adj.",
+          "correct": "心理的；心理学的",
+          "options": [
+            "心态的；心理状态的",
+            "情绪的；情感上的",
+            "心理的；心理学的",
+            "精神的；心智的"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-008",
+          "word": "exhausted",
+          "pos": "adj.",
+          "correct": "精疲力竭的",
+          "options": [
+            "疲惫的；疲倦的",
+            "虚脱的；筋疲力尽的",
+            "劳累的；劳累过度的",
+            "精疲力竭的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-009",
+          "word": "interfere",
+          "pos": "v.",
+          "correct": "干扰；妨碍",
+          "options": [
+            "干涉；干预",
+            "干扰；妨碍",
+            "扰乱；打乱",
+            "妨碍；阻碍"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-010",
+          "word": "boost",
+          "pos": "v.",
+          "correct": "促进；提高",
+          "options": [
+            "推动；推进",
+            "刺激；激发",
+            "促进；提高",
+            "提升；拉高"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-011",
+          "word": "confidence",
+          "pos": "n.",
+          "correct": "信心；自信",
+          "options": [
+            "信心；自信",
+            "把握；确定性",
+            "信念；相信",
+            "自信；自信心"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-012",
+          "word": "recover",
+          "pos": "v.",
+          "correct": "恢复；康复",
+          "options": [
+            "好转；改善",
+            "复原；恢复原状",
+            "恢复；康复",
+            "康复；痊愈"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-013",
+          "word": "attitude",
+          "pos": "n.",
+          "correct": "态度；看法",
+          "options": [
+            "观念；想法",
+            "立场；站位",
+            "看法；观点",
+            "态度；看法"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-014",
+          "word": "persist",
+          "pos": "v.",
+          "correct": "持续；坚持",
+          "options": [
+            "存续；继续存在",
+            "残留；遗留",
+            "延续；持续",
+            "持续；坚持"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-015",
+          "word": "bias",
+          "pos": "n.",
+          "correct": "偏见；偏向",
+          "options": [
+            "歧视；区别对待",
+            "偏见；偏向",
+            "偏向；偏袒",
+            "成见；先入之见"
+          ],
+          "answerIndex": 1,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-016",
+          "word": "prospect",
+          "pos": "n.",
+          "correct": "前景；可能性",
+          "options": [
+            "远景；长远景象",
+            "可能性；机会",
+            "前途；前程",
+            "前景；可能性"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-017",
+          "word": "be qualified for",
+          "pos": "phr.",
+          "correct": "有资格…；胜任…",
+          "options": [
+            "胜任…；能担当…",
+            "有资格…；胜任…",
+            "适合…；适宜…",
+            "符合…的条件"
+          ],
+          "answerIndex": 1,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-018",
+          "word": "notion",
+          "pos": "n.",
+          "correct": "观念；想法",
+          "options": [
+            "想法；念头",
+            "观念；想法",
+            "看法；见解",
+            "概念；定义"
+          ],
+          "answerIndex": 1,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-019",
+          "word": "acceptable",
+          "pos": "adj.",
+          "correct": "可接受的；合意的",
+          "options": [
+            "适宜的；合适的",
+            "合意的；称心的",
+            "可接受的；合意的",
+            "可容忍的；能忍受的"
+          ],
+          "answerIndex": 2,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-020",
+          "word": "supportive",
+          "pos": "adj.",
+          "correct": "支持的；给予帮助的",
+          "options": [
+            "支持的；给予帮助的",
+            "拥护的；支持的",
+            "赞同的；赞成的",
+            "协助的；配合的"
+          ],
+          "answerIndex": 0,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-021",
+          "word": "take up",
+          "pos": "phr.",
+          "correct": "着手处理；开始从事",
+          "options": [
+            "着手；动手处理",
+            "承担；肩负",
+            "着手处理；开始从事",
+            "开始从事；做起"
+          ],
+          "answerIndex": 2,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-022",
+          "word": "appropriate",
+          "pos": "adj.",
+          "correct": "适当的；恰当的",
+          "options": [
+            "适宜的；切合的",
+            "适当的；恰当的",
+            "合适的；适宜的",
+            "妥帖的；得体的"
+          ],
+          "answerIndex": 1,
+          "location": "Section B G段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-023",
+          "word": "endure",
+          "pos": "v.",
+          "correct": "持续存在；忍受",
+          "options": [
+            "延续；持续",
+            "存续；继续存在",
+            "持久；长久存在",
+            "持续存在；忍受"
+          ],
+          "answerIndex": 3,
+          "location": "Section B I段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-024",
+          "word": "on behalf of",
+          "pos": "phr.",
+          "correct": "代表；为了",
+          "options": [
+            "代替；替代",
+            "代表；为了",
+            "为了；为…着想",
+            "受…委托"
+          ],
+          "answerIndex": 1,
+          "location": "Section B N段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-025",
+          "word": "rival",
+          "pos": "n.",
+          "correct": "竞争对手；敌手",
+          "options": [
+            "劲敌；强敌",
+            "竞争对手；敌手",
+            "竞争者；角逐者",
+            "对手；敌手"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-026",
+          "word": "enhance",
+          "pos": "v.",
+          "correct": "提高；增强",
+          "options": [
+            "增进；促进",
+            "提高；增强",
+            "提升；拉高",
+            "强化；加强"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-027",
+          "word": "hinder",
+          "pos": "v.",
+          "correct": "阻碍；妨碍",
+          "options": [
+            "阻碍；妨碍",
+            "拖累；拖后腿",
+            "妨碍；阻挠",
+            "制约；限制"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-028",
+          "word": "venture",
+          "pos": "n.",
+          "correct": "企业；风险项目",
+          "options": [
+            "商业冒险；投机",
+            "投资事业；经营项目",
+            "创业项目；新创企业",
+            "企业；风险项目"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-029",
+          "word": "integrity",
+          "pos": "n.",
+          "correct": "正直；诚信",
+          "options": [
+            "诚实；老实",
+            "操守；品行",
+            "廉正；廉洁",
+            "正直；诚信"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-030",
+          "word": "be committed to",
+          "pos": "phr.",
+          "correct": "致力于；专心于",
+          "options": [
+            "投身于；投入",
+            "献身于；奉献",
+            "致力于；专心于",
+            "专注于；专心于"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-031",
+          "word": "reflect on",
+          "pos": "phr.",
+          "correct": "仔细考虑；反思",
+          "options": [
+            "仔细考虑；反思",
+            "思考；思索",
+            "审视；省察",
+            "回顾；回想"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-032",
+          "word": "resort to",
+          "pos": "phr.",
+          "correct": "诉诸；求助于",
+          "options": [
+            "依靠；依赖",
+            "采取；采用",
+            "诉诸；求助于",
+            "求助于；求助"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 Q47 B项",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-033",
+          "word": "perform",
+          "pos": "v.",
+          "correct": "执行；完成",
+          "options": [
+            "执行；完成",
+            "实施；施行",
+            "完成；做成",
+            "履行；执行"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-034",
+          "word": "effectively",
+          "pos": "adv.",
+          "correct": "有效地；高效地",
+          "options": [
+            "切实地；实实在在地",
+            "顺利地；顺畅地",
+            "高效地；有效率地",
+            "有效地；高效地"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-035",
+          "word": "concept",
+          "pos": "n.",
+          "correct": "概念；观念",
+          "options": [
+            "理念；思想",
+            "观念；理念",
+            "概念；观念",
+            "定义；释义"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-036",
+          "word": "perspective",
+          "pos": "n.",
+          "correct": "视角；观点",
+          "options": [
+            "立场；态度",
+            "角度；立足点",
+            "视角；观点",
+            "观点；看法"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-037",
+          "word": "flexibility",
+          "pos": "n.",
+          "correct": "灵活性；弹性",
+          "options": [
+            "变通；变通性",
+            "弹性；伸缩性",
+            "机动性；机动灵活",
+            "灵活性；弹性"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-038",
+          "word": "efficient",
+          "pos": "adj.",
+          "correct": "高效的；效率高的",
+          "options": [
+            "高效的；效率高的",
+            "得力的；能干的",
+            "高效率的；高产的",
+            "省时的；省力的"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-039",
+          "word": "on the other side of the coin",
+          "pos": "phr.",
+          "correct": "另一方面；反过来看",
+          "options": [
+            "反过来说；反之",
+            "与此相对；相形之下",
+            "从另一方面看",
+            "另一方面；反过来看"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-040",
+          "word": "adapt to",
+          "pos": "phr.",
+          "correct": "适应；适合",
+          "options": [
+            "适合；契合",
+            "融入；融入其中",
+            "顺应；顺从",
+            "适应；适合"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-2-041",
+          "word": "reform and opening-up",
+          "pos": "phr.",
+          "correct": "改革开放",
+          "options": [
+            "改革开放",
+            "改革开放政策",
+            "经济体制改革",
+            "对外开放；开放政策"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-042",
+          "word": "remarkable",
+          "pos": "adj.",
+          "correct": "显著的；非凡的",
+          "options": [
+            "非凡的；不寻常的",
+            "明显的；显眼的",
+            "突出的；出众的",
+            "显著的；非凡的"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-043",
+          "word": "backward",
+          "pos": "adj.",
+          "correct": "落后的；向后的",
+          "options": [
+            "滞后的；发展缓慢的",
+            "落后的；向后的",
+            "陈旧的；过时的",
+            "欠发达的；不发达的"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-044",
+          "word": "insufficient",
+          "pos": "adj.",
+          "correct": "不足的；不够的",
+          "options": [
+            "不足的；不够的",
+            "欠缺的；缺少的",
+            "有限的；受限的",
+            "短缺的；匮乏的"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-045",
+          "word": "be satisfied with",
+          "pos": "phr.",
+          "correct": "满足于；对…满意",
+          "options": [
+            "对…知足；知足于",
+            "满足于；对…满意",
+            "对…满意；称心",
+            "对…认可；接受"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-046",
+          "word": "diverse",
+          "pos": "adj.",
+          "correct": "多样的；不同的",
+          "options": [
+            "多样的；不同的",
+            "多种多样的；形形色色的",
+            "多元的；多样化的",
+            "丰富的；丰盛的"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-047",
+          "word": "quality",
+          "pos": "n.",
+          "correct": "质量；品质",
+          "options": [
+            "水准；水平",
+            "品级；档次",
+            "质地；成色",
+            "质量；品质"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-048",
+          "word": "living standard",
+          "pos": "n.",
+          "correct": "生活水平",
+          "options": [
+            "生活品质；生活质量",
+            "生活水准；生活程度",
+            "生活水平",
+            "生活状况；生活条件"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-049",
+          "word": "organic",
+          "pos": "adj.",
+          "correct": "有机的；有机物的",
+          "options": [
+            "绿色的；环保的",
+            "无公害的；安全的",
+            "生态的；生态友好的",
+            "有机的；有机物的"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-2-050",
+          "word": "popular",
+          "pos": "adj.",
+          "correct": "受欢迎的；流行的",
+          "options": [
+            "受青睐的；受喜爱",
+            "普及的；盛行的",
+            "受欢迎的；流行的",
+            "热门的；炙手可热的"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2023-12-3",
+      "label": "2023年12月第3套",
+      "items": [
+        {
+          "id": "2023-12-3-001",
+          "word": "well-being",
+          "pos": "n.",
+          "correct": "幸福；福祉",
+          "options": [
+            "富足；富裕",
+            "幸福感；快乐",
+            "幸福；福祉",
+            "安康；安乐"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-002",
+          "word": "diet",
+          "pos": "n.",
+          "correct": "饮食；日常食物",
+          "options": [
+            "营养；养分",
+            "食谱；菜谱",
+            "饮食；日常食物",
+            "膳食；饭菜"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-003",
+          "word": "indicator",
+          "pos": "n.",
+          "correct": "指标；标志",
+          "options": [
+            "指数；系数",
+            "参数；参量",
+            "标志；表征",
+            "指标；标志"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-004",
+          "word": "stress",
+          "pos": "n.",
+          "correct": "压力；紧张",
+          "options": [
+            "压迫感；重压",
+            "压力；紧张",
+            "紧张；紧迫",
+            "负担；负荷"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-005",
+          "word": "quantified",
+          "pos": "adj.",
+          "correct": "量化的；定量化的",
+          "options": [
+            "可测量的；可测定的",
+            "数据化的；数字化的",
+            "数值化的；数值的",
+            "量化的；定量化的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-006",
+          "word": "aspect",
+          "pos": "n.",
+          "correct": "方面；层面",
+          "options": [
+            "层面；层次",
+            "方面；层面",
+            "侧面；方面之一",
+            "角度；侧面"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-007",
+          "word": "reflect",
+          "pos": "v.",
+          "correct": "反映；体现",
+          "options": [
+            "折射；映照",
+            "体现；表现",
+            "反映；体现",
+            "映射；映现"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-008",
+          "word": "a growing body of",
+          "pos": "phr.",
+          "correct": "大量的；越来越多的",
+          "options": [
+            "不断积累的",
+            "大量的；越来越多的",
+            "数量可观的",
+            "日益增多的"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-009",
+          "word": "be associated with",
+          "pos": "phr.",
+          "correct": "与…相关；与…有联系",
+          "options": [
+            "与…有关；与…相关联",
+            "与…相对应",
+            "与…相关；与…有联系",
+            "与…相联系"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-010",
+          "word": "recovery",
+          "pos": "n.",
+          "correct": "恢复；康复",
+          "options": [
+            "痊愈；复原",
+            "恢复；康复",
+            "康复；痊愈",
+            "好转；改善"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-011",
+          "word": "isolation",
+          "pos": "n.",
+          "correct": "孤立；隔离",
+          "options": [
+            "孤立；隔离",
+            "隔绝；隔离状态",
+            "孤独；孤单",
+            "分离；脱离"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-012",
+          "word": "prior",
+          "pos": "adj.",
+          "correct": "先前的；较早的",
+          "options": [
+            "之前的；以往的",
+            "先前的；较早的",
+            "早先的；起初的",
+            "原有的；原来的"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-013",
+          "word": "addiction",
+          "pos": "n.",
+          "correct": "上瘾；沉迷",
+          "options": [
+            "嗜好；癖好",
+            "沉迷；沉溺",
+            "依赖；成瘾性依赖",
+            "上瘾；沉迷"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-014",
+          "word": "aggressive",
+          "pos": "adj.",
+          "correct": "好斗的；侵略性的",
+          "options": [
+            "粗暴的；粗暴无礼的",
+            "挑衅的；好挑衅的",
+            "好斗的；侵略性的",
+            "攻击性的；有攻击性的"
+          ],
+          "answerIndex": 2,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-015",
+          "word": "provoke",
+          "pos": "v.",
+          "correct": "引发；激起",
+          "options": [
+            "招致；引来",
+            "挑起；惹起",
+            "激起；引起",
+            "引发；激起"
+          ],
+          "answerIndex": 3,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-016",
+          "word": "beneficial",
+          "pos": "adj.",
+          "correct": "有益的；有利的",
+          "options": [
+            "有帮助的；有益的",
+            "良性的；良性的",
+            "有益的；有利的",
+            "有利的；有好处"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-017",
+          "word": "engage in",
+          "pos": "phr.",
+          "correct": "参与；从事",
+          "options": [
+            "从事；投身于",
+            "投身于；投入",
+            "参与；从事",
+            "介入；参加"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-018",
+          "word": "passionate",
+          "pos": "adj.",
+          "correct": "热情的；热烈的",
+          "options": [
+            "热衷的；酷爱的",
+            "热切的；热忱的",
+            "热情的；热烈的",
+            "充满激情的"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-019",
+          "word": "ambivalent",
+          "pos": "adj.",
+          "correct": "矛盾的；犹豫不决的",
+          "options": [
+            "摇摆不定的",
+            "爱憎交织的",
+            "犹豫的；迟疑的",
+            "矛盾的；犹豫不决的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-020",
+          "word": "privacy",
+          "pos": "n.",
+          "correct": "隐私；私密",
+          "options": [
+            "私密；私密性",
+            "隐私；私密",
+            "个人空间；私人空间",
+            "私生活；个人生活"
+          ],
+          "answerIndex": 1,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-021",
+          "word": "literacy",
+          "pos": "n.",
+          "correct": "读写能力；素养",
+          "options": [
+            "读写能力；素养",
+            "文化素养；素养",
+            "识字能力；认字",
+            "读写水平；阅读写作能力"
+          ],
+          "answerIndex": 0,
+          "location": "Section B G段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-022",
+          "word": "anxiety",
+          "pos": "n.",
+          "correct": "焦虑；担忧",
+          "options": [
+            "焦虑；担忧",
+            "紧张；焦躁",
+            "不安；忐忑",
+            "担忧；忧虑"
+          ],
+          "answerIndex": 0,
+          "location": "Section B G段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-023",
+          "word": "strike a blow",
+          "pos": "phr.",
+          "correct": "给予打击；造成损害",
+          "options": [
+            "予以重创；重击",
+            "带来损害；损及",
+            "造成打击；冲击",
+            "给予打击；造成损害"
+          ],
+          "answerIndex": 3,
+          "location": "Section B J段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-024",
+          "word": "moderation",
+          "pos": "n.",
+          "correct": "适度；节制",
+          "options": [
+            "克制；自我克制",
+            "适度；节制",
+            "节制；克制",
+            "分寸；限度"
+          ],
+          "answerIndex": 1,
+          "location": "Section B M段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-025",
+          "word": "affection",
+          "pos": "n.",
+          "correct": "喜爱；感情",
+          "options": [
+            "喜爱；感情",
+            "深情；柔情",
+            "爱慕；爱恋",
+            "钟爱；疼爱"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-026",
+          "word": "beloved",
+          "pos": "adj.",
+          "correct": "深受喜爱的",
+          "options": [
+            "受宠爱的；得宠的",
+            "令人爱慕的；可爱的",
+            "深受喜爱的",
+            "受爱戴的；受拥护的"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-027",
+          "word": "purchase",
+          "pos": "v.",
+          "correct": "购买；采购",
+          "options": [
+            "采购；采买",
+            "购置；添置",
+            "购买；采购",
+            "买下；购入"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-028",
+          "word": "apparent",
+          "pos": "adj.",
+          "correct": "明显的；显而易见的",
+          "options": [
+            "显然的；明摆着的",
+            "显而易见的；显然的",
+            "一目了然的；明白的",
+            "明显的；显而易见的"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-029",
+          "word": "obstacle",
+          "pos": "n.",
+          "correct": "障碍；阻碍",
+          "options": [
+            "难关；难题",
+            "阻碍；妨碍物",
+            "绊脚石；拦路虎",
+            "障碍；阻碍"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-030",
+          "word": "overcome",
+          "pos": "v.",
+          "correct": "克服；战胜",
+          "options": [
+            "克服；战胜",
+            "攻克；攻下",
+            "战胜；击败",
+            "越过；跨过"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-031",
+          "word": "successive",
+          "pos": "adj.",
+          "correct": "连续的；接连的",
+          "options": [
+            "接连的；连续不断",
+            "连续的；接连的",
+            "连任的；连届的",
+            "相继的；一个接一个的"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-032",
+          "word": "remarkable",
+          "pos": "adj.",
+          "correct": "非凡的；显著的",
+          "options": [
+            "引人注目的；瞩目的",
+            "非凡的；显著的",
+            "出众的；超群的",
+            "卓越的；杰出的"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-033",
+          "word": "instinct",
+          "pos": "n.",
+          "correct": "本能；直觉",
+          "options": [
+            "直觉；直觉力",
+            "天性；本性",
+            "本能；直觉",
+            "本能反应；直觉反应"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-034",
+          "word": "subjective",
+          "pos": "adj.",
+          "correct": "主观的；个人的",
+          "options": [
+            "主观的；个人的",
+            "个人的；一己的",
+            "臆断的；凭臆想的",
+            "片面的；不全面的"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-035",
+          "word": "rational",
+          "pos": "adj.",
+          "correct": "理性的；合理的",
+          "options": [
+            "理性的；合理的",
+            "合理的；合乎情理的",
+            "明智的；通达的",
+            "理智的；明智的"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-036",
+          "word": "likelihood",
+          "pos": "n.",
+          "correct": "可能性；概率",
+          "options": [
+            "或然性；可能性",
+            "几率；或然率",
+            "概率；几率",
+            "可能性；概率"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-037",
+          "word": "dilemma",
+          "pos": "n.",
+          "correct": "困境；进退两难",
+          "options": [
+            "难题；棘手问题",
+            "困境；进退两难",
+            "窘境；尴尬处境",
+            "两难；两难境地"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-038",
+          "word": "acknowledge",
+          "pos": "v.",
+          "correct": "承认；认可",
+          "options": [
+            "确认；证实",
+            "承认；认可",
+            "供认；坦白",
+            "认可；确认"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-039",
+          "word": "rely on",
+          "pos": "phr.",
+          "correct": "依靠；依赖",
+          "options": [
+            "仰仗；倚仗",
+            "依靠；依赖",
+            "依赖；仰赖",
+            "凭借；借助"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-040",
+          "word": "in conjunction",
+          "pos": "phr.",
+          "correct": "结合；共同",
+          "options": [
+            "协同；配合",
+            "共同；一道",
+            "结合；共同",
+            "连同；与…一起"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2023-12-3-041",
+          "word": "living standard",
+          "pos": "n.",
+          "correct": "生活水平",
+          "options": [
+            "生活品质；生活质量",
+            "生活水平",
+            "生活水准；生活程度",
+            "生活状况；生活条件"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-042",
+          "word": "improve",
+          "pos": "v.",
+          "correct": "提高；改善",
+          "options": [
+            "提升；抬高",
+            "改善；改进",
+            "增进；增强",
+            "提高；改善"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-043",
+          "word": "nutritious",
+          "pos": "adj.",
+          "correct": "有营养的；滋养的",
+          "options": [
+            "滋养的；滋补的",
+            "有营养的；滋养的",
+            "滋补的；补身的",
+            "营养丰富的；高营养的"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-044",
+          "word": "variety",
+          "pos": "n.",
+          "correct": "多样性；种类",
+          "options": [
+            "丰富性；丰富多彩",
+            "多样性；种类",
+            "多样化；多样性",
+            "种类繁多；品类丰富"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-045",
+          "word": "local",
+          "pos": "adj.",
+          "correct": "本地的；当地的",
+          "options": [
+            "地方性的；区域性的",
+            "当地的；本地土生",
+            "本地的；当地的",
+            "本土的；本乡的"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-046",
+          "word": "logistics",
+          "pos": "n.",
+          "correct": "物流；后勤",
+          "options": [
+            "供应链；供应体系",
+            "配送；运送",
+            "物流；后勤",
+            "后勤；后勤保障"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-047",
+          "word": "specialty",
+          "pos": "n.",
+          "correct": "特产；特色",
+          "options": [
+            "土特产；地方特产",
+            "特产；特色",
+            "名产；名优产品",
+            "特色产品；特色"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-048",
+          "word": "structure",
+          "pos": "n.",
+          "correct": "结构；构造",
+          "options": [
+            "架构；框架",
+            "构造；构架",
+            "结构；构造",
+            "组成；构成"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-049",
+          "word": "quality",
+          "pos": "n.",
+          "correct": "质量；品质",
+          "options": [
+            "质量；品质",
+            "水准；水平",
+            "质地；成色",
+            "品级；档次"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2023-12-3-050",
+          "word": "healthy",
+          "pos": "adj.",
+          "correct": "健康的；有益健康的",
+          "options": [
+            "康健的；身心健康的",
+            "强健的；健壮的",
+            "健康的；有益健康的",
+            "健全的；康健的"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2024-06-1",
+      "label": "2024年6月第1套",
+      "items": [
+        {
+          "id": "2024-06-1-001",
+          "word": "beneficial",
+          "pos": "adj.",
+          "correct": "有益的；有利的",
+          "options": [
+            "良性的；良好的",
+            "有利的；有好处",
+            "有帮助的；有益的",
+            "有益的；有利的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-002",
+          "word": "intensity",
+          "pos": "n.",
+          "correct": "强度；强烈程度",
+          "options": [
+            "强烈程度；剧烈程度",
+            "强度；强烈程度",
+            "剧烈程度；激烈程度",
+            "力度；力量"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-003",
+          "word": "systematic",
+          "pos": "adj.",
+          "correct": "系统的；有条理的",
+          "options": [
+            "有步骤的；按部就班",
+            "系统的；有条理的",
+            "成体系的；体系化的",
+            "有条理的；有条不紊"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-004",
+          "word": "review",
+          "pos": "n.",
+          "correct": "综述；评论",
+          "options": [
+            "综述；评论",
+            "概览；概述",
+            "评论；评论文章",
+            "述评；评述"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-005",
+          "word": "dip into",
+          "pos": "phr.",
+          "correct": "浏览；涉猎",
+          "options": [
+            "翻阅；翻看",
+            "浏览；涉猎",
+            "略读；粗读",
+            "涉猎；浅尝"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-006",
+          "word": "distinction",
+          "pos": "n.",
+          "correct": "区别；差异",
+          "options": [
+            "界限；分界",
+            "区别；差异",
+            "差异；不同",
+            "差别；分别"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-007",
+          "word": "involve",
+          "pos": "v.",
+          "correct": "包括；涉及",
+          "options": [
+            "包含；含有",
+            "包括；涉及",
+            "囊括；涵盖",
+            "涉及；牵涉"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-008",
+          "word": "oxygen",
+          "pos": "n.",
+          "correct": "氧气",
+          "options": [
+            "一氧化碳",
+            "臭氧；臭氧层",
+            "二氧化碳",
+            "氧气"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-009",
+          "word": "in contrast",
+          "pos": "phr.",
+          "correct": "相比之下；相反",
+          "options": [
+            "反之；反过来说",
+            "相比之下；对照之下",
+            "相比之下；相反",
+            "与此对照；与此相对"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-010",
+          "word": "break down",
+          "pos": "phr.",
+          "correct": "分解；分解成",
+          "options": [
+            "分化；分化成",
+            "分解；分解成",
+            "拆解；拆分",
+            "降解；分解"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-011",
+          "word": "mood",
+          "pos": "n.",
+          "correct": "情绪；心情",
+          "options": [
+            "心态；心理状态",
+            "情绪；心绪",
+            "心情；心境",
+            "情绪；心情"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-012",
+          "word": "contradictory",
+          "pos": "adj.",
+          "correct": "矛盾的；对立的",
+          "options": [
+            "不一致的；相矛盾的",
+            "对立的；对立冲突的",
+            "矛盾的；对立的",
+            "相抵触的；抵触的"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-013",
+          "word": "economist",
+          "pos": "n.",
+          "correct": "经济学家",
+          "options": [
+            "经济学者；经济研究员",
+            "经济分析师；分析员",
+            "财经专家；财经评论员",
+            "经济学家"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-014",
+          "word": "decline",
+          "pos": "v.",
+          "correct": "下降；衰退",
+          "options": [
+            "衰退；衰落",
+            "下降；衰退",
+            "减少；递减",
+            "下滑；下降"
+          ],
+          "answerIndex": 1,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-015",
+          "word": "stable",
+          "pos": "adj.",
+          "correct": "稳定的；稳固的",
+          "options": [
+            "平稳的；平稳不变",
+            "安定的；安定的",
+            "稳定的；稳固的",
+            "稳固的；牢固的"
+          ],
+          "answerIndex": 2,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-016",
+          "word": "mystery",
+          "pos": "n.",
+          "correct": "谜；奥秘",
+          "options": [
+            "谜团；疑团",
+            "疑问；疑惑",
+            "谜；奥秘",
+            "奥秘；玄机"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-017",
+          "word": "on track",
+          "pos": "phr.",
+          "correct": "步入正轨；有望实现",
+          "options": [
+            "有望达成；有望",
+            "步入正轨；有望实现",
+            "进展顺利；顺利推进",
+            "走上轨道；上轨道"
+          ],
+          "answerIndex": 1,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-018",
+          "word": "translate into",
+          "pos": "phr.",
+          "correct": "转化为；变成",
+          "options": [
+            "换算为；折算为",
+            "转化为；变成",
+            "转化为；转成",
+            "转变成；转变"
+          ],
+          "answerIndex": 1,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-019",
+          "word": "sufficient",
+          "pos": "adj.",
+          "correct": "足够的；充分的",
+          "options": [
+            "足够的；充分的",
+            "充足的；充裕的",
+            "充分的；充足的",
+            "够用的；足量的"
+          ],
+          "answerIndex": 0,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-020",
+          "word": "era",
+          "pos": "n.",
+          "correct": "时代；年代",
+          "options": [
+            "时代；年代",
+            "年代；年份",
+            "时期；阶段",
+            "世代；时代"
+          ],
+          "answerIndex": 0,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-021",
+          "word": "conclusive",
+          "pos": "adj.",
+          "correct": "确定的；结论性的",
+          "options": [
+            "确凿的；确切的",
+            "确定的；结论性的",
+            "决定性的；起决定作用",
+            "有说服力的；令人信服"
+          ],
+          "answerIndex": 1,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-022",
+          "word": "inequality",
+          "pos": "n.",
+          "correct": "不平等；不均等",
+          "options": [
+            "不均衡；失衡",
+            "不平等；不均等",
+            "不平等；不公平",
+            "不均等；不均匀"
+          ],
+          "answerIndex": 1,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-023",
+          "word": "precisely",
+          "pos": "adv.",
+          "correct": "精确地；恰好",
+          "options": [
+            "精准地；精确",
+            "精确地；恰好",
+            "确切地；准确",
+            "恰好；正好"
+          ],
+          "answerIndex": 1,
+          "location": "Section B H段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-024",
+          "word": "prosperity",
+          "pos": "n.",
+          "correct": "繁荣；兴旺",
+          "options": [
+            "繁荣；兴旺",
+            "兴旺；兴盛",
+            "富庶；富足",
+            "昌盛；繁盛"
+          ],
+          "answerIndex": 0,
+          "location": "Section B K段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-025",
+          "word": "approval",
+          "pos": "n.",
+          "correct": "认可；赞成",
+          "options": [
+            "认可；肯定",
+            "赞同；同意",
+            "赞成；赞同",
+            "认可；赞成"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-026",
+          "word": "unproductive",
+          "pos": "adj.",
+          "correct": "徒劳的；无成效的",
+          "options": [
+            "徒劳的；无成效的",
+            "无成效的；没有效果",
+            "徒劳的；白费的",
+            "收效甚微的；成效不大"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-027",
+          "word": "exhausting",
+          "pos": "adj.",
+          "correct": "令人疲惫的",
+          "options": [
+            "令人疲倦的；累人的",
+            "令人疲惫的",
+            "使人劳累的；费神的",
+            "耗神的；费神的"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-028",
+          "word": "abandon",
+          "pos": "v.",
+          "correct": "抛弃；放弃",
+          "options": [
+            "舍弃；丢下",
+            "遗弃；舍弃",
+            "离弃；弃之不顾",
+            "抛弃；放弃"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-029",
+          "word": "desperately",
+          "pos": "adv.",
+          "correct": "拼命地；绝望地",
+          "options": [
+            "不顾一切地；拼命",
+            "拼命地；不顾一切",
+            "竭力地；极力地",
+            "拼命地；绝望地"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-030",
+          "word": "external",
+          "pos": "adj.",
+          "correct": "外部的；外界的",
+          "options": [
+            "外界的；外面的",
+            "外在的；外来的",
+            "外部的；外来的",
+            "外部的；外界的"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-031",
+          "word": "restrain",
+          "pos": "v.",
+          "correct": "抑制；克制",
+          "options": [
+            "约束；束缚",
+            "克制；自制",
+            "压抑；压制",
+            "抑制；克制"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-032",
+          "word": "take to heart",
+          "pos": "phr.",
+          "correct": "把…放在心上；认真对待",
+          "options": [
+            "对…耿耿于怀",
+            "把…放在心上；认真对待",
+            "把…记在心上",
+            "认真对待；当真"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 Q46 C项",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-033",
+          "word": "renovate",
+          "pos": "v.",
+          "correct": "更新；修复",
+          "options": [
+            "翻新；整修",
+            "整修；修缮",
+            "更新；修复",
+            "更新；改造"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-034",
+          "word": "forge",
+          "pos": "v.",
+          "correct": "建立；锻造",
+          "options": [
+            "铸就；造就",
+            "缔造；创建",
+            "建立；结成",
+            "建立；锻造"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-035",
+          "word": "accumulate",
+          "pos": "v.",
+          "correct": "积累；积聚",
+          "options": [
+            "积聚；累积",
+            "积攒；攒下",
+            "累积；堆叠",
+            "积累；积聚"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-036",
+          "word": "conventional",
+          "pos": "adj.",
+          "correct": "传统的；常规的",
+          "options": [
+            "传统的；常规的",
+            "传统的；因袭的",
+            "常规的；惯常的",
+            "惯常的；习以为常的"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-037",
+          "word": "contribute to",
+          "pos": "phr.",
+          "correct": "有助于；促成",
+          "options": [
+            "有助于；促成",
+            "有益于；利于",
+            "有助于；有益于",
+            "促成；促使"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-038",
+          "word": "curiosity",
+          "pos": "n.",
+          "correct": "好奇心；求知欲",
+          "options": [
+            "求知欲；求知心",
+            "好奇心；求知欲",
+            "好奇心；猎奇心",
+            "探究欲；探索欲"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第6段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-039",
+          "word": "refresh",
+          "pos": "v.",
+          "correct": "使恢复活力；刷新",
+          "options": [
+            "使焕然一新；更新",
+            "使清醒；醒脑",
+            "使恢复精力；提神",
+            "使恢复活力；刷新"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第6段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-040",
+          "word": "deteriorate",
+          "pos": "v.",
+          "correct": "恶化；退化",
+          "options": [
+            "恶化；变坏",
+            "恶化；退化",
+            "退化；衰退",
+            "变坏；转坏"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 Q51 B项",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-1-041",
+          "word": "traditional",
+          "pos": "adj.",
+          "correct": "传统的；惯例的",
+          "options": [
+            "传统的；惯例的",
+            "古老传承的；世代相传的",
+            "因袭的；沿袭的",
+            "惯例的；惯常的"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-042",
+          "word": "residence",
+          "pos": "n.",
+          "correct": "住宅；居所",
+          "options": [
+            "住宅；居所",
+            "住所；居所",
+            "寓所；住处",
+            "宅第；宅院"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-043",
+          "word": "courtyard",
+          "pos": "n.",
+          "correct": "庭院；院子",
+          "options": [
+            "庭院；庭园",
+            "庭院；院子",
+            "院子；院落",
+            "天井；内院"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-044",
+          "word": "enclose",
+          "pos": "v.",
+          "correct": "围住；把…围起来",
+          "options": [
+            "围住；把…围起来",
+            "环绕；围住",
+            "合围；包围",
+            "圈起；围起"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-045",
+          "word": "comfortable",
+          "pos": "adj.",
+          "correct": "舒适的；舒服的",
+          "options": [
+            "安逸的；安适的",
+            "舒适的；舒服的",
+            "舒服的；舒坦的",
+            "惬意的；舒适惬意"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-046",
+          "word": "extended family",
+          "pos": "n.",
+          "correct": "大家庭",
+          "options": [
+            "大家族式家庭",
+            "几代同堂的家庭",
+            "大家庭",
+            "大家族；家族"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-047",
+          "word": "typical",
+          "pos": "adj.",
+          "correct": "典型的；有代表性的",
+          "options": [
+            "典型的；有代表性的",
+            "典型的；标准式的",
+            "代表性的；有代表性",
+            "标志性的；颇具代表性的"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-048",
+          "word": "unique",
+          "pos": "adj.",
+          "correct": "独特的；独一无二的",
+          "options": [
+            "独一无二的；唯一",
+            "别具一格的；独具特色",
+            "独特的；独一无二的",
+            "独有的；独一份的"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-049",
+          "word": "heritage",
+          "pos": "n.",
+          "correct": "遗产；传统",
+          "options": [
+            "历史遗存；遗迹",
+            "文化遗产；文化遗存",
+            "传统；传承",
+            "遗产；传统"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-1-050",
+          "word": "gradually",
+          "pos": "adv.",
+          "correct": "逐渐地；逐步地",
+          "options": [
+            "日渐；日益",
+            "渐渐地；慢慢",
+            "逐渐地；逐步地",
+            "逐步地；一步一步"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2024-06-2",
+      "label": "2024年6月第2套",
+      "items": [
+        {
+          "id": "2024-06-2-001",
+          "word": "convey",
+          "pos": "v.",
+          "correct": "传达；表达",
+          "options": [
+            "传达；表达",
+            "表达；表述",
+            "传达；转达",
+            "传递；传送"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-002",
+          "word": "emotion",
+          "pos": "n.",
+          "correct": "情感；情绪",
+          "options": [
+            "情绪；心绪",
+            "情感；情绪",
+            "情感；感情",
+            "感情；情愫"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-003",
+          "word": "tendency",
+          "pos": "n.",
+          "correct": "倾向；趋势",
+          "options": [
+            "趋势；走势",
+            "倾向；趋向",
+            "势头；势头倾向",
+            "倾向；趋势"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-004",
+          "word": "concrete",
+          "pos": "adj.",
+          "correct": "具体的；实在的",
+          "options": [
+            "具体的；明确的",
+            "实在的；实有的",
+            "具体的；实在的",
+            "明确的；确切的"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-005",
+          "word": "means",
+          "pos": "n.",
+          "correct": "手段；方法",
+          "options": [
+            "手段；方法",
+            "手段；方式",
+            "途径；渠道",
+            "方法；办法"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-006",
+          "word": "conclusion",
+          "pos": "n.",
+          "correct": "结论；推论",
+          "options": [
+            "推论；推断",
+            "结论；结语",
+            "论断；判定",
+            "结论；推论"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-007",
+          "word": "pattern",
+          "pos": "n.",
+          "correct": "模式；规律",
+          "options": [
+            "范式；样式",
+            "规律；法则",
+            "模式；范式",
+            "模式；规律"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-008",
+          "word": "visualize",
+          "pos": "v.",
+          "correct": "想象；使形象化",
+          "options": [
+            "想象；使形象化",
+            "设想；构想",
+            "想象；设想",
+            "形象化；具象化"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-009",
+          "word": "determinant",
+          "pos": "n.",
+          "correct": "决定因素",
+          "options": [
+            "关键因素；关键要素",
+            "决定因素",
+            "决定条件；决定性条件",
+            "主导因素；主要因素"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-010",
+          "word": "manipulate",
+          "pos": "v.",
+          "correct": "操纵；控制",
+          "options": [
+            "操控；把控",
+            "操纵；操控",
+            "操纵；控制",
+            "控制；支配"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-011",
+          "word": "interpersonal",
+          "pos": "adj.",
+          "correct": "人际的；人与人之间的",
+          "options": [
+            "人际交往的；人际关系的",
+            "人际的；人与人之间的",
+            "人际间的；社交层面的",
+            "人际交往的；人际间的"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-012",
+          "word": "context",
+          "pos": "n.",
+          "correct": "情境；背景",
+          "options": [
+            "情境；背景",
+            "情境；场合",
+            "背景；环境",
+            "语境；上下文"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-013",
+          "word": "retirement",
+          "pos": "n.",
+          "correct": "退休；退役",
+          "options": [
+            "离休；告老",
+            "退休；退职",
+            "退役；退伍",
+            "退休；退役"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-014",
+          "word": "irrational",
+          "pos": "adj.",
+          "correct": "不理性的；荒谬的",
+          "options": [
+            "不理性的；荒谬的",
+            "不理智的；感情用事的",
+            "荒谬的；悖理的",
+            "非理性的；不理智的"
+          ],
+          "answerIndex": 0,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-015",
+          "word": "trait",
+          "pos": "n.",
+          "correct": "特征；特点",
+          "options": [
+            "特征；特点",
+            "特点；特质",
+            "特征；特性",
+            "特性；品性"
+          ],
+          "answerIndex": 0,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-016",
+          "word": "resemble",
+          "pos": "v.",
+          "correct": "像；与…相似",
+          "options": [
+            "像；与…相似",
+            "类似；近似",
+            "相似；相像",
+            "近似；与…相仿"
+          ],
+          "answerIndex": 0,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-017",
+          "word": "equivalent",
+          "pos": "adj.",
+          "correct": "等同的；相等的",
+          "options": [
+            "相等的；等值的",
+            "等同的；同等的",
+            "等同的；相等的",
+            "相当的；旗鼓相当的"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-018",
+          "word": "in light of",
+          "pos": "phr.",
+          "correct": "鉴于；根据",
+          "options": [
+            "鉴于；根据",
+            "根据；依据",
+            "鉴于；考虑到",
+            "考虑到；顾及"
+          ],
+          "answerIndex": 0,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-019",
+          "word": "hypothetical",
+          "pos": "adj.",
+          "correct": "假设的；假定的",
+          "options": [
+            "假定的；设想的",
+            "虚拟的；虚构的",
+            "假设的；假想的",
+            "假设的；假定的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-020",
+          "word": "consequence",
+          "pos": "n.",
+          "correct": "后果；结果",
+          "options": [
+            "后果；影响",
+            "结果；成果",
+            "后果；结果",
+            "影响；效应"
+          ],
+          "answerIndex": 2,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-021",
+          "word": "procrastination",
+          "pos": "n.",
+          "correct": "拖延；耽搁",
+          "options": [
+            "拖沓；拖拉",
+            "拖延；延宕",
+            "耽搁；延误",
+            "拖延；耽搁"
+          ],
+          "answerIndex": 3,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-022",
+          "word": "identify with",
+          "pos": "phr.",
+          "correct": "认同；与…产生共鸣",
+          "options": [
+            "认同；认可",
+            "感同身受；深有同感",
+            "共鸣；产生共鸣",
+            "认同；与…产生共鸣"
+          ],
+          "answerIndex": 3,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-023",
+          "word": "instant gratification",
+          "pos": "phr.",
+          "correct": "即时满足",
+          "options": [
+            "即时快感；短暂满足",
+            "立即满足；即刻满足",
+            "当下满足；眼前满足",
+            "即时满足"
+          ],
+          "answerIndex": 3,
+          "location": "Section B I段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-024",
+          "word": "ambitious",
+          "pos": "adj.",
+          "correct": "有雄心的；有抱负的",
+          "options": [
+            "有抱负的；胸怀大志",
+            "有野心的；有进取心",
+            "志向远大的；雄心勃勃",
+            "有雄心的；有抱负的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B M段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-025",
+          "word": "entrepreneur",
+          "pos": "n.",
+          "correct": "企业家；创业者",
+          "options": [
+            "创业者；创业人士",
+            "企业家；创业者",
+            "企业经营者；经营者",
+            "创业家；企业创办人"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-026",
+          "word": "determination",
+          "pos": "n.",
+          "correct": "决心；决意",
+          "options": [
+            "意志；意志力",
+            "决断；果断",
+            "决心；决意",
+            "毅力；坚毅"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-027",
+          "word": "discipline",
+          "pos": "n.",
+          "correct": "自律；纪律",
+          "options": [
+            "自律；自我约束",
+            "纪律；规约",
+            "自律；纪律",
+            "自制；克制"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-028",
+          "word": "talent",
+          "pos": "n.",
+          "correct": "天赋；才能",
+          "options": [
+            "天赋；天资",
+            "才能；才干",
+            "天赋；才能",
+            "天资；资质"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-029",
+          "word": "motivation",
+          "pos": "n.",
+          "correct": "动力；积极性",
+          "options": [
+            "动机；动因",
+            "动力；推动力",
+            "动力；积极性",
+            "积极性；干劲"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-030",
+          "word": "stick to",
+          "pos": "phr.",
+          "correct": "坚持；遵守",
+          "options": [
+            "坚持；坚守",
+            "坚持；遵守",
+            "遵守；遵循",
+            "坚守；不放弃"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-031",
+          "word": "self-control",
+          "pos": "n.",
+          "correct": "自制力；自我控制",
+          "options": [
+            "自控；克制力",
+            "自制力；自控力",
+            "自我控制；自我约束",
+            "自制力；自我控制"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-032",
+          "word": "get off track",
+          "pos": "phr.",
+          "correct": "偏离正轨；走偏",
+          "options": [
+            "跑偏；偏离轨道",
+            "偏离正轨；脱轨",
+            "偏离正轨；走偏",
+            "走偏；偏离方向"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第6段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-033",
+          "word": "grant",
+          "pos": "n.",
+          "correct": "拨款；补助金",
+          "options": [
+            "拨款；补助金",
+            "资助款；经费",
+            "补助金；资助款",
+            "津贴；补贴"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-034",
+          "word": "foundation",
+          "pos": "n.",
+          "correct": "基金会；基础",
+          "options": [
+            "基金；基金机构",
+            "公益基金；慈善基金",
+            "基金会；基础",
+            "基金会；基金组织"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-035",
+          "word": "donation",
+          "pos": "n.",
+          "correct": "捐赠；捐款",
+          "options": [
+            "捐赠；捐款",
+            "捐款；捐助",
+            "捐助；捐赠物",
+            "捐赠；捐献"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-036",
+          "word": "sponsorship",
+          "pos": "n.",
+          "correct": "赞助；资助",
+          "options": [
+            "资助；资助款",
+            "赞助；资助",
+            "赞助；赞助费",
+            "冠名赞助；商业赞助"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-037",
+          "word": "objective",
+          "pos": "adj.",
+          "correct": "客观的；公正的",
+          "options": [
+            "中立的；中立客观",
+            "无偏见的；没有成见",
+            "公正的；不偏不倚",
+            "客观的；公正的"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-038",
+          "word": "misleading",
+          "pos": "adj.",
+          "correct": "误导性的；引人误解的",
+          "options": [
+            "引人误解的；误导的",
+            "误导性的；引人误解的",
+            "误导性的；迷惑人的",
+            "失实的；不实的"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-039",
+          "word": "consistent with",
+          "pos": "phr.",
+          "correct": "与…一致；符合",
+          "options": [
+            "与…相符；相符",
+            "与…吻合；吻合",
+            "符合；契合",
+            "与…一致；符合"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-040",
+          "word": "go a long way towards",
+          "pos": "phr.",
+          "correct": "对…大有帮助",
+          "options": [
+            "对…很有助益",
+            "对…大有帮助",
+            "对…帮助很大",
+            "大大有助于；大为有助于"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-2-041",
+          "word": "lunar calendar",
+          "pos": "n.",
+          "correct": "农历；阴历",
+          "options": [
+            "节气；二十四节气",
+            "阳历；太阳历",
+            "公历；格里高利历",
+            "农历；阴历"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-042",
+          "word": "originate",
+          "pos": "v.",
+          "correct": "起源；发源",
+          "options": [
+            "发源；发端",
+            "起源；发源",
+            "发端；起始",
+            "起始；肇始"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-043",
+          "word": "agriculture",
+          "pos": "n.",
+          "correct": "农业；农事",
+          "options": [
+            "农业；农事",
+            "农耕；耕作",
+            "种植业；农业生产",
+            "农事；农活"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-044",
+          "word": "record",
+          "pos": "v.",
+          "correct": "记录；记载",
+          "options": [
+            "记录；记载",
+            "登记；记载下来",
+            "记述；笔录",
+            "记载；记述"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-045",
+          "word": "arrange",
+          "pos": "v.",
+          "correct": "安排；布置",
+          "options": [
+            "布置；部署",
+            "调度；统筹",
+            "筹划；安排",
+            "安排；布置"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-046",
+          "word": "natural resources",
+          "pos": "n.",
+          "correct": "自然资源",
+          "options": [
+            "自然资源",
+            "自然禀赋；天然禀赋",
+            "天然资源；天然禀赋",
+            "矿产资源；矿物资源"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-047",
+          "word": "climate",
+          "pos": "n.",
+          "correct": "气候；气候条件",
+          "options": [
+            "天气；气象",
+            "气候条件；气象条件",
+            "气候；天候",
+            "气候；气候条件"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-048",
+          "word": "yield",
+          "pos": "n.",
+          "correct": "产量；收成",
+          "options": [
+            "收成；收成量",
+            "产量；收成",
+            "产出；产量",
+            "收成；收获量"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-049",
+          "word": "traditional",
+          "pos": "adj.",
+          "correct": "传统的；惯例的",
+          "options": [
+            "传统的；惯例的",
+            "世代相传的；传承的",
+            "惯例的；惯常的",
+            "因袭的；沿袭的"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-2-050",
+          "word": "widely",
+          "pos": "adv.",
+          "correct": "广泛地；普遍地",
+          "options": [
+            "广泛地；广为",
+            "普遍地；普遍",
+            "广范围地；大范围",
+            "广泛地；普遍地"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2024-06-3",
+      "label": "2024年6月第3套",
+      "items": [
+        {
+          "id": "2024-06-3-001",
+          "word": "threaten",
+          "pos": "v.",
+          "correct": "威胁；危及",
+          "options": [
+            "威胁；危及",
+            "胁迫；威逼",
+            "恐吓；吓唬",
+            "危及；危害"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-002",
+          "word": "artificial intelligence",
+          "pos": "phr.",
+          "correct": "人工智能",
+          "options": [
+            "人工智能",
+            "深度学习；深度神经网络",
+            "机器人技术；智能机器人",
+            "机器学习；机器学习技术"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-003",
+          "word": "intensive",
+          "pos": "adj.",
+          "correct": "密集的；集中的",
+          "options": [
+            "密集的；密集化",
+            "高强度的；强化的",
+            "集中的；集中式",
+            "密集的；集中的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-004",
+          "word": "react",
+          "pos": "v.",
+          "correct": "反应；回应",
+          "options": [
+            "应对；应付",
+            "反应；回应",
+            "反响；作出反应",
+            "回应；应答"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-005",
+          "word": "survey",
+          "pos": "n.",
+          "correct": "调查；民意调查",
+          "options": [
+            "问卷调查；问卷",
+            "调研；调查研究",
+            "调查；民意调查",
+            "民意测验；民调"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-006",
+          "word": "principle",
+          "pos": "n.",
+          "correct": "原则；原理",
+          "options": [
+            "原理；定律",
+            "法则；原理",
+            "准则；准绳",
+            "原则；原理"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-007",
+          "word": "reverse",
+          "pos": "v.",
+          "correct": "逆转；颠倒",
+          "options": [
+            "颠倒；翻转",
+            "扭转；扭转过来",
+            "逆转；颠倒",
+            "反转；倒转"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-008",
+          "word": "in the long term",
+          "pos": "phr.",
+          "correct": "从长远来看",
+          "options": [
+            "从长远来看",
+            "从长远看；长远来看",
+            "从长计议；长远地看",
+            "长期而言；就长期而言"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-009",
+          "word": "paradoxical",
+          "pos": "adj.",
+          "correct": "自相矛盾的；悖论的",
+          "options": [
+            "自相矛盾的；悖论的",
+            "自相矛盾的；矛盾",
+            "悖论的；悖理",
+            "似是而非的；似非而是"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-010",
+          "word": "identify with",
+          "pos": "phr.",
+          "correct": "认同；与…有同感",
+          "options": [
+            "认同；与…有同感",
+            "感同身受；深有同感",
+            "认同；认可",
+            "共鸣；产生共鸣"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-011",
+          "word": "pose a threat to",
+          "pos": "phr.",
+          "correct": "对…构成威胁",
+          "options": [
+            "威胁到…；危及",
+            "对…构成威胁",
+            "对…形成威胁",
+            "对…造成危险"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-012",
+          "word": "conflict",
+          "pos": "n.",
+          "correct": "冲突；矛盾",
+          "options": [
+            "矛盾；抵触",
+            "摩擦；不和",
+            "冲突；矛盾",
+            "争执；争端"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-013",
+          "word": "institution",
+          "pos": "n.",
+          "correct": "机构；制度",
+          "options": [
+            "机构；团体",
+            "团体；社会组织",
+            "组织；机构组织",
+            "机构；制度"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-014",
+          "word": "endanger",
+          "pos": "v.",
+          "correct": "危及；危害",
+          "options": [
+            "威胁；胁迫",
+            "危及；危害",
+            "危及；使遭危险",
+            "危害；损害"
+          ],
+          "answerIndex": 1,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-015",
+          "word": "criterion",
+          "pos": "n.",
+          "correct": "标准；准则",
+          "options": [
+            "尺度；衡量标准",
+            "标准；评判标准",
+            "准则；准绳",
+            "标准；准则"
+          ],
+          "answerIndex": 3,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-016",
+          "word": "operate",
+          "pos": "v.",
+          "correct": "运行；操作",
+          "options": [
+            "运行；操作",
+            "操作；操控",
+            "运作；运营",
+            "运转；运作"
+          ],
+          "answerIndex": 0,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-017",
+          "word": "severe",
+          "pos": "adj.",
+          "correct": "严重的；严厉的",
+          "options": [
+            "剧烈的；猛烈的",
+            "严厉的；严苛的",
+            "严重的；严厉的",
+            "严峻的；严酷的"
+          ],
+          "answerIndex": 2,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-018",
+          "word": "render",
+          "pos": "v.",
+          "correct": "使成为；使变得",
+          "options": [
+            "使变得；使成",
+            "使成为；使变得",
+            "使成为；变为",
+            "致使；使得"
+          ],
+          "answerIndex": 1,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-019",
+          "word": "policy",
+          "pos": "n.",
+          "correct": "政策；方针",
+          "options": [
+            "方针；路线",
+            "策略；对策",
+            "政策；方针",
+            "政策；施策"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-020",
+          "word": "assignment",
+          "pos": "n.",
+          "correct": "作业；任务",
+          "options": [
+            "作业；课业任务",
+            "作业；任务",
+            "任务；工作任务",
+            "功课；课业"
+          ],
+          "answerIndex": 1,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-021",
+          "word": "object",
+          "pos": "v.",
+          "correct": "反对；不赞成",
+          "options": [
+            "抗议；提出异议",
+            "抵制；抗拒",
+            "反对；不赞成",
+            "反对；不赞同"
+          ],
+          "answerIndex": 2,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-022",
+          "word": "bring to an end",
+          "pos": "phr.",
+          "correct": "结束；终止",
+          "options": [
+            "结束；终止",
+            "了结；了断",
+            "终止；中止",
+            "结束；收尾"
+          ],
+          "answerIndex": 0,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-023",
+          "word": "eliminate",
+          "pos": "v.",
+          "correct": "消除；排除",
+          "options": [
+            "清除；清理",
+            "剔除；除掉",
+            "消除；排除",
+            "排除；去除"
+          ],
+          "answerIndex": 2,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-024",
+          "word": "deprive",
+          "pos": "v.",
+          "correct": "剥夺；使丧失",
+          "options": [
+            "剥夺；褫夺",
+            "使丧失；夺去",
+            "夺走；使失去",
+            "剥夺；使丧失"
+          ],
+          "answerIndex": 3,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-025",
+          "word": "fashion",
+          "pos": "n.",
+          "correct": "时尚；时装",
+          "options": [
+            "潮流；风尚",
+            "风尚；时兴",
+            "时尚；时装",
+            "时装；服装时尚"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-026",
+          "word": "thesis",
+          "pos": "n.",
+          "correct": "论点；论文",
+          "options": [
+            "主旨；中心论点",
+            "论点；论题",
+            "论题；主旨",
+            "论点；论文"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-027",
+          "word": "restriction",
+          "pos": "n.",
+          "correct": "限制；约束",
+          "options": [
+            "限制；制约",
+            "限定；限制规定",
+            "限制；约束",
+            "约束；约束条件"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-028",
+          "word": "nobility",
+          "pos": "n.",
+          "correct": "贵族；高贵",
+          "options": [
+            "贵族；高贵",
+            "贵族身份；贵族地位",
+            "高贵；高贵身份",
+            "贵族；贵族阶层"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-029",
+          "word": "imitate",
+          "pos": "v.",
+          "correct": "模仿；仿效",
+          "options": [
+            "模仿；仿效",
+            "仿效；效仿",
+            "效法；学样",
+            "模仿；仿照"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-030",
+          "word": "preserve",
+          "pos": "v.",
+          "correct": "保护；保持",
+          "options": [
+            "保护；保持",
+            "保护；护卫",
+            "保存；保全",
+            "维护；维持"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-031",
+          "word": "underlying",
+          "pos": "adj.",
+          "correct": "潜在的；根本的",
+          "options": [
+            "深层的；深层",
+            "潜在的；根本的",
+            "潜在的；隐性的",
+            "根本的；根本性"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-032",
+          "word": "profound",
+          "pos": "adj.",
+          "correct": "深刻的；深远的",
+          "options": [
+            "深刻的；深切",
+            "深远的；深远",
+            "深邃的；精深",
+            "深刻的；深远的"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-033",
+          "word": "persuasion",
+          "pos": "n.",
+          "correct": "说服；劝说",
+          "options": [
+            "说服；劝说",
+            "劝说；劝服",
+            "说服力；劝服力",
+            "说动；劝诱"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-034",
+          "word": "instinctive",
+          "pos": "adj.",
+          "correct": "本能的；直觉的",
+          "options": [
+            "本能的；直觉的",
+            "直觉的；凭直觉的",
+            "天生的；与生俱来",
+            "本能的；出于本能"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-035",
+          "word": "employer",
+          "pos": "n.",
+          "correct": "雇主；老板",
+          "options": [
+            "雇佣者；雇主方",
+            "老板；东家",
+            "用人单位；雇佣方",
+            "雇主；老板"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-036",
+          "word": "teamwork",
+          "pos": "n.",
+          "correct": "团队合作；协作",
+          "options": [
+            "配合；团队配合",
+            "协作；协同配合",
+            "协同；协力",
+            "团队合作；协作"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-037",
+          "word": "leadership",
+          "pos": "n.",
+          "correct": "领导力；领导",
+          "options": [
+            "领导能力；统御力",
+            "统领；统率",
+            "领导力；领导",
+            "领导；领导才干"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-038",
+          "word": "compelling",
+          "pos": "adj.",
+          "correct": "有说服力的；引人注目的",
+          "options": [
+            "引人注目的；抓人眼球",
+            "有力的；有力量的",
+            "有说服力的；引人注目的",
+            "令人信服的；可信的"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-039",
+          "word": "collaboration",
+          "pos": "n.",
+          "correct": "合作；协作",
+          "options": [
+            "合作；协作",
+            "配合；协力",
+            "合作；联手",
+            "协作；协同"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-040",
+          "word": "bring about",
+          "pos": "phr.",
+          "correct": "带来；促成",
+          "options": [
+            "导致；引起",
+            "带来；促成",
+            "带来；招致",
+            "促成；促使"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-06-3-041",
+          "word": "character",
+          "pos": "n.",
+          "correct": "汉字；字符",
+          "options": [
+            "汉字；字符",
+            "笔画；笔顺",
+            "单词；词语",
+            "字母；拼音字母"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-042",
+          "word": "symbolize",
+          "pos": "v.",
+          "correct": "象征；代表",
+          "options": [
+            "寓意；寄寓",
+            "象征；代表",
+            "象征；表征",
+            "代表；表示"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-043",
+          "word": "auspicious",
+          "pos": "adj.",
+          "correct": "吉祥的；吉利的",
+          "options": [
+            "祥瑞的；吉祥瑞气",
+            "吉利的；祥瑞的",
+            "吉祥的；吉利的",
+            "吉庆的；喜庆吉祥"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-044",
+          "word": "custom",
+          "pos": "n.",
+          "correct": "习俗；风俗",
+          "options": [
+            "民俗；民间习俗",
+            "风俗；风俗习惯",
+            "惯例；惯习",
+            "习俗；风俗"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-045",
+          "word": "household",
+          "pos": "n.",
+          "correct": "家庭；一户人家",
+          "options": [
+            "家庭；一户人家",
+            "人家；住户",
+            "户；一户",
+            "家庭；家户"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-046",
+          "word": "prosperity",
+          "pos": "n.",
+          "correct": "繁荣；昌盛",
+          "options": [
+            "繁荣；昌盛",
+            "昌盛；繁盛",
+            "富强；富庶",
+            "兴旺；兴盛"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-047",
+          "word": "stability",
+          "pos": "n.",
+          "correct": "稳定；安定",
+          "options": [
+            "安定；安稳",
+            "稳定；安定",
+            "平稳；平稳状态",
+            "稳固；稳固性"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-048",
+          "word": "express",
+          "pos": "v.",
+          "correct": "表达；表示",
+          "options": [
+            "表达；表示",
+            "表露；流露",
+            "表示；表明",
+            "传达；传递"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-049",
+          "word": "expectation",
+          "pos": "n.",
+          "correct": "期待；期望",
+          "options": [
+            "盼望；企盼",
+            "期许；期待",
+            "期望；期盼",
+            "期待；期望"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-06-3-050",
+          "word": "upside down",
+          "pos": "phr.",
+          "correct": "倒置地；颠倒地",
+          "options": [
+            "倒置地；颠倒地",
+            "倒着；反着",
+            "反置地；翻转地",
+            "倒过来；颠倒过来"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2024-12-1",
+      "label": "2024年12月第1套",
+      "items": [
+        {
+          "id": "2024-12-1-001",
+          "word": "influential",
+          "pos": "adj.",
+          "correct": "有影响力的",
+          "options": [
+            "有影响力的",
+            "颇具影响的；影响较大",
+            "有号召力的；有感召力",
+            "有分量的；有权威的"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-002",
+          "word": "publish",
+          "pos": "v.",
+          "correct": "出版；发表",
+          "options": [
+            "出版；刊行",
+            "出版；发表",
+            "发表；刊发",
+            "刊行；印行"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-003",
+          "word": "numerous",
+          "pos": "adj.",
+          "correct": "众多的；许多的",
+          "options": [
+            "许多的；很多",
+            "大量的；大量",
+            "众多的；许多的",
+            "为数众多的；数量众多"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-004",
+          "word": "masterpiece",
+          "pos": "n.",
+          "correct": "杰作；名著",
+          "options": [
+            "名著；名作",
+            "代表作；代表作品",
+            "佳作；优秀作品",
+            "杰作；名著"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-005",
+          "word": "accomplishment",
+          "pos": "n.",
+          "correct": "成就；成绩",
+          "options": [
+            "成绩；业绩",
+            "建树；功绩",
+            "成果；成就",
+            "成就；成绩"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-006",
+          "word": "capacity",
+          "pos": "n.",
+          "correct": "能力；容量",
+          "options": [
+            "才能；才干",
+            "容量；容纳量",
+            "能力；本领",
+            "能力；容量"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-007",
+          "word": "deteriorate",
+          "pos": "v.",
+          "correct": "恶化；退化",
+          "options": [
+            "恶化；退化",
+            "变坏；转坏",
+            "衰退；衰落",
+            "减退；减弱"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-008",
+          "word": "recall",
+          "pos": "n.",
+          "correct": "记忆力；回忆",
+          "options": [
+            "记忆；记住的能力",
+            "记忆力；回忆",
+            "记性；记忆力",
+            "回忆；回想"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-009",
+          "word": "comprehend",
+          "pos": "v.",
+          "correct": "理解；领会",
+          "options": [
+            "理解；领会",
+            "领悟；悟出",
+            "理解；读懂",
+            "领会；领悟"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-010",
+          "word": "adulthood",
+          "pos": "n.",
+          "correct": "成年；成年期",
+          "options": [
+            "壮年；成年时期",
+            "成人阶段；成年阶段",
+            "成年；成年期",
+            "成年期；成人期"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-011",
+          "word": "mastery",
+          "pos": "n.",
+          "correct": "掌握；精通",
+          "options": [
+            "掌握；精通",
+            "娴熟；熟练",
+            "精通；精通程度",
+            "熟练掌握；精通掌握"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-012",
+          "word": "approximately",
+          "pos": "adv.",
+          "correct": "大约；大概",
+          "options": [
+            "大概；约莫",
+            "大致；约略",
+            "大约；大概",
+            "约莫；左右"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-013",
+          "word": "quest",
+          "pos": "n.",
+          "correct": "追求；探索",
+          "options": [
+            "追求；探索",
+            "探寻；寻求",
+            "追寻；追求",
+            "探索；探求"
+          ],
+          "answerIndex": 0,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-014",
+          "word": "attain",
+          "pos": "v.",
+          "correct": "达到；获得",
+          "options": [
+            "实现；达成",
+            "获得；取得",
+            "达到；获得",
+            "达到；达成"
+          ],
+          "answerIndex": 2,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-015",
+          "word": "mysterious",
+          "pos": "adj.",
+          "correct": "神秘的；难以理解的",
+          "options": [
+            "玄妙的；玄乎的",
+            "难以解释的；费解的",
+            "神秘的；莫测的",
+            "神秘的；难以理解的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-016",
+          "word": "dominate",
+          "pos": "v.",
+          "correct": "主导；支配",
+          "options": [
+            "主宰；掌控",
+            "支配；主宰",
+            "主导；左右",
+            "主导；支配"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-017",
+          "word": "lifelong",
+          "pos": "adj.",
+          "correct": "终身的；一生的",
+          "options": [
+            "终生的；一辈子",
+            "毕生的；终生",
+            "终身的；一生的",
+            "一生的；终身"
+          ],
+          "answerIndex": 2,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-018",
+          "word": "continuous",
+          "pos": "adj.",
+          "correct": "持续的；连续不断的",
+          "options": [
+            "持续的；连绵不断",
+            "不间断的；连续",
+            "连续不断的；不间断",
+            "持续的；连续不断的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-019",
+          "word": "self-awareness",
+          "pos": "n.",
+          "correct": "自我意识；自觉",
+          "options": [
+            "自我认知；自我认识",
+            "自我意识；自觉",
+            "自觉；自知",
+            "自我觉察；自我省察"
+          ],
+          "answerIndex": 1,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-020",
+          "word": "adjustment",
+          "pos": "n.",
+          "correct": "调整；调节",
+          "options": [
+            "调整；微调",
+            "调适；调整适应",
+            "调节；调解",
+            "调整；调节"
+          ],
+          "answerIndex": 3,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-021",
+          "word": "respondent",
+          "pos": "n.",
+          "correct": "受访者；回答者",
+          "options": [
+            "应答者；回答者",
+            "调查对象；受访对象",
+            "受访者；回答者",
+            "被调查者；受调查者"
+          ],
+          "answerIndex": 2,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-022",
+          "word": "resist",
+          "pos": "v.",
+          "correct": "抵制；抵抗",
+          "options": [
+            "抵制；抵抗",
+            "抵抗；抗拒",
+            "抵制；抵触",
+            "抗拒；反抗"
+          ],
+          "answerIndex": 0,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-023",
+          "word": "in the name of",
+          "pos": "phr.",
+          "correct": "以…的名义；为了",
+          "options": [
+            "以…为由",
+            "借…之名",
+            "以…的名义；为了",
+            "打着…的旗号"
+          ],
+          "answerIndex": 2,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-024",
+          "word": "in vain",
+          "pos": "phr.",
+          "correct": "徒劳；白费",
+          "options": [
+            "徒劳；白费",
+            "无果；毫无结果",
+            "白费；枉然",
+            "枉然；徒然"
+          ],
+          "answerIndex": 0,
+          "location": "Section B K段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-025",
+          "word": "weaken",
+          "pos": "v.",
+          "correct": "削弱；减弱",
+          "options": [
+            "弱化；使变弱",
+            "衰减；削弱",
+            "减弱；弱化",
+            "削弱；减弱"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-026",
+          "word": "tipping point",
+          "pos": "n.",
+          "correct": "临界点；转折点",
+          "options": [
+            "临界点；临界状态",
+            "引爆点；爆发点",
+            "转折点；转捩点",
+            "临界点；转折点"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-027",
+          "word": "shortsighted",
+          "pos": "adj.",
+          "correct": "短视的；目光短浅的",
+          "options": [
+            "近视的；只顾眼前",
+            "短视的；目光短浅的",
+            "目光短浅的；缺乏远见",
+            "缺乏远见的；短见"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-028",
+          "word": "prescribe",
+          "pos": "v.",
+          "correct": "开处方；规定",
+          "options": [
+            "规定；订明",
+            "开处方；规定",
+            "医嘱；开方",
+            "开药；开处方"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-029",
+          "word": "remedy",
+          "pos": "v.",
+          "correct": "补救；纠正",
+          "options": [
+            "矫正；改正",
+            "纠正；矫正",
+            "补救；纠正",
+            "补救；弥补"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-030",
+          "word": "vacant",
+          "pos": "adj.",
+          "correct": "空置的；空缺的",
+          "options": [
+            "空置的；空缺的",
+            "闲置的；空闲的",
+            "空置的；无人使用的",
+            "空缺的；空额"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-031",
+          "word": "revive",
+          "pos": "v.",
+          "correct": "复兴；使复苏",
+          "options": [
+            "复兴；使复苏",
+            "复苏；苏醒",
+            "复兴；使重新流行",
+            "重振；振兴"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-032",
+          "word": "defy",
+          "pos": "v.",
+          "correct": "违抗；蔑视",
+          "options": [
+            "蔑视；藐视",
+            "公然反抗；不服",
+            "违抗；蔑视",
+            "违抗；抗拒"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-033",
+          "word": "profession",
+          "pos": "n.",
+          "correct": "职业；行业",
+          "options": [
+            "专业；专业领域",
+            "行业；业界",
+            "职业；行业",
+            "职业；行当"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-034",
+          "word": "percentage",
+          "pos": "n.",
+          "correct": "百分比；百分率",
+          "options": [
+            "比率；比例",
+            "占比；所占比例",
+            "百分比；百分率",
+            "百分率；百分数"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-035",
+          "word": "major in",
+          "pos": "phr.",
+          "correct": "主修；专攻",
+          "options": [
+            "主攻；以…为主修",
+            "攻读；研修",
+            "专攻；攻读",
+            "主修；专攻"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-036",
+          "word": "historian",
+          "pos": "n.",
+          "correct": "历史学家",
+          "options": [
+            "史学研究者；史学工作者",
+            "历史学者；史学家",
+            "历史学家",
+            "史学研究家；历史研究学者"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-037",
+          "word": "pioneer",
+          "pos": "n.",
+          "correct": "先驱；开拓者",
+          "options": [
+            "先驱；开拓者",
+            "先行者；先导",
+            "开拓者；拓荒者",
+            "开创者；创始者"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-038",
+          "word": "reflect on",
+          "pos": "phr.",
+          "correct": "反思；回顾",
+          "options": [
+            "反思；回顾",
+            "回顾；回望",
+            "思索；反思",
+            "反省；自省"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-039",
+          "word": "on an equal footing",
+          "pos": "phr.",
+          "correct": "处于平等地位",
+          "options": [
+            "平起平坐；不分高下",
+            "处于平等地位",
+            "处于同等地位；同等",
+            "地位平等；平等相待"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第7段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-040",
+          "word": "hail",
+          "pos": "v.",
+          "correct": "称赞；欢呼",
+          "options": [
+            "赞誉；称誉",
+            "欢呼；喝彩",
+            "称赞；欢呼",
+            "称颂；颂扬"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第9段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-1-041",
+          "word": "environmental protection",
+          "pos": "n.",
+          "correct": "环境保护",
+          "options": [
+            "环保；环境保护工作",
+            "生态保护；生态维护",
+            "环境保全；环境维护",
+            "环境保护"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-042",
+          "word": "pollution",
+          "pos": "n.",
+          "correct": "污染；污染物",
+          "options": [
+            "污染物；污染物质",
+            "污染；污染状况",
+            "沾染；污损",
+            "污染；污染物"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-043",
+          "word": "reduce",
+          "pos": "v.",
+          "correct": "减少；降低",
+          "options": [
+            "降低；压低",
+            "削减；削减开支",
+            "减量；减少用量",
+            "减少；降低"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-044",
+          "word": "clean energy",
+          "pos": "n.",
+          "correct": "清洁能源",
+          "options": [
+            "清洁电力；清洁动力",
+            "绿色能源；环保能源",
+            "清洁能源",
+            "洁净能源；清洁型能源"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-045",
+          "word": "public transport",
+          "pos": "n.",
+          "correct": "公共交通",
+          "options": [
+            "公用交通；大众交通",
+            "公共运输；公共交通运输",
+            "公共交通",
+            "公交系统；公交"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-046",
+          "word": "promote",
+          "pos": "v.",
+          "correct": "推广；促进",
+          "options": [
+            "推广；推行",
+            "推广；促进",
+            "推动；助推",
+            "促进；推进"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-047",
+          "word": "implement",
+          "pos": "v.",
+          "correct": "实施；执行",
+          "options": [
+            "实施；付诸实施",
+            "实施；执行",
+            "落实；贯彻",
+            "执行；施行"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-048",
+          "word": "urban",
+          "pos": "adj.",
+          "correct": "城市的；城镇的",
+          "options": [
+            "城区的；市区的",
+            "都市的；都会的",
+            "城镇的；市镇的",
+            "城市的；城镇的"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-049",
+          "word": "rural",
+          "pos": "adj.",
+          "correct": "农村的；乡村的",
+          "options": [
+            "乡村的；乡间的",
+            "乡下的；农村地区",
+            "农村的；乡村的",
+            "村镇的；村落"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-1-050",
+          "word": "cooperation",
+          "pos": "n.",
+          "correct": "合作；协作",
+          "options": [
+            "合作；协作",
+            "联手；合作共事",
+            "协作；协力",
+            "配合；协同"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2024-12-2",
+      "label": "2024年12月第2套",
+      "items": [
+        {
+          "id": "2024-12-2-001",
+          "word": "deprive",
+          "pos": "v.",
+          "correct": "剥夺；使丧失",
+          "options": [
+            "剥夺；使丧失",
+            "使丧失；夺去",
+            "夺走；使失去",
+            "褫夺；剥夺掉"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-002",
+          "word": "sensitivity",
+          "pos": "n.",
+          "correct": "敏感性；灵敏度",
+          "options": [
+            "敏感性；灵敏度",
+            "灵敏度；灵敏性",
+            "灵敏性；反应灵敏",
+            "敏感度；敏感程度"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-003",
+          "word": "interact",
+          "pos": "v.",
+          "correct": "互动；相互作用",
+          "options": [
+            "协作；配合",
+            "互动；相互作用",
+            "沟通；交流",
+            "联络；联系"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-004",
+          "word": "shift",
+          "pos": "v.",
+          "correct": "改变；转移",
+          "options": [
+            "转移；挪移",
+            "转变；转变方向",
+            "改变；变换",
+            "改变；转移"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-005",
+          "word": "frequency",
+          "pos": "n.",
+          "correct": "频率；频繁程度",
+          "options": [
+            "频次；出现次数",
+            "频率；振动频率",
+            "频度；频繁度",
+            "频率；频繁程度"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-006",
+          "word": "reveal",
+          "pos": "v.",
+          "correct": "揭示；显示",
+          "options": [
+            "显露；展露",
+            "透露；披露",
+            "揭示；揭露",
+            "揭示；显示"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-007",
+          "word": "significant",
+          "pos": "adj.",
+          "correct": "显著的；重要的",
+          "options": [
+            "重大的；要紧的",
+            "明显的；显眼的",
+            "实质性的；实质的",
+            "显著的；重要的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-008",
+          "word": "critical",
+          "pos": "adj.",
+          "correct": "关键的；危急的",
+          "options": [
+            "紧要的；紧急的",
+            "至关重要的；要害的",
+            "关键的；危急的",
+            "关键的；决定性"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-009",
+          "word": "adaptable",
+          "pos": "adj.",
+          "correct": "可适应的；能适应的",
+          "options": [
+            "变通性强的；灵活适应",
+            "能适应的；可适应",
+            "适应性强的；适应力强",
+            "可适应的；能适应的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-010",
+          "word": "disprove",
+          "pos": "v.",
+          "correct": "证明…有误；驳倒",
+          "options": [
+            "证明有误；证伪",
+            "证明…有误；驳倒",
+            "驳倒；驳斥",
+            "反驳；反证"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-011",
+          "word": "assign",
+          "pos": "v.",
+          "correct": "分配；指派",
+          "options": [
+            "指派；委派",
+            "分配；配给",
+            "分配；指派",
+            "分派；派定"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-012",
+          "word": "distribution",
+          "pos": "n.",
+          "correct": "分配；分布",
+          "options": [
+            "配置；调配",
+            "散布；分布状态",
+            "分配；分布",
+            "分发；分派"
+          ],
+          "answerIndex": 2,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-013",
+          "word": "innovation",
+          "pos": "n.",
+          "correct": "创新；革新",
+          "options": [
+            "创新；推陈出新",
+            "创新；革新",
+            "变革；改革",
+            "革新；变革"
+          ],
+          "answerIndex": 1,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-014",
+          "word": "awareness",
+          "pos": "n.",
+          "correct": "意识；认识",
+          "options": [
+            "认知；认知度",
+            "意识；认识",
+            "认识；认知",
+            "意识；知觉"
+          ],
+          "answerIndex": 1,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-015",
+          "word": "harm",
+          "pos": "n.",
+          "correct": "危害；损害",
+          "options": [
+            "危害；祸害",
+            "伤害；损伤",
+            "损害；伤害",
+            "危害；损害"
+          ],
+          "answerIndex": 3,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-016",
+          "word": "campaigner",
+          "pos": "n.",
+          "correct": "活动人士；运动参与者",
+          "options": [
+            "活动人士；运动参与者",
+            "倡导者；倡议者",
+            "运动人士；社会运动者",
+            "活动家；社会活动家"
+          ],
+          "answerIndex": 0,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-017",
+          "word": "fossil fuel",
+          "pos": "n.",
+          "correct": "化石燃料",
+          "options": [
+            "矿物燃料；矿石燃料",
+            "化石能源；矿物能源",
+            "碳基燃料；含碳燃料",
+            "化石燃料"
+          ],
+          "answerIndex": 3,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-018",
+          "word": "single-use",
+          "pos": "adj.",
+          "correct": "一次性的；单次使用的",
+          "options": [
+            "一次性的；单次使用的",
+            "用后即弃的；即弃型",
+            "单次使用的；一次性使用",
+            "一次性消耗的；不可重复"
+          ],
+          "answerIndex": 0,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-019",
+          "word": "alternative",
+          "pos": "n.",
+          "correct": "替代品；替代方案",
+          "options": [
+            "替代方案；备选方案",
+            "替代品；替代方案",
+            "备选方案；备选项",
+            "替代物；取代物"
+          ],
+          "answerIndex": 1,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-020",
+          "word": "out of reach",
+          "pos": "phr.",
+          "correct": "遥不可及；无法企及",
+          "options": [
+            "够不着；伸手不及",
+            "遥不可及；无法企及",
+            "难以企及；难以达到",
+            "可望而不可即；遥远"
+          ],
+          "answerIndex": 1,
+          "location": "Section B E段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-021",
+          "word": "consumption",
+          "pos": "n.",
+          "correct": "消费；消耗",
+          "options": [
+            "消费；消耗",
+            "耗用；耗费",
+            "消耗；耗用",
+            "消费；消费量"
+          ],
+          "answerIndex": 0,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-022",
+          "word": "recyclable",
+          "pos": "adj.",
+          "correct": "可回收的；可循环利用的",
+          "options": [
+            "可回收的；可循环利用的",
+            "可回收利用的；能回收",
+            "可循环利用的；可循环",
+            "可再利用的；可重复利用"
+          ],
+          "answerIndex": 0,
+          "location": "Section B G段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-023",
+          "word": "in force",
+          "pos": "phr.",
+          "correct": "生效；在实施中",
+          "options": [
+            "在实施中；正在施行",
+            "有效；有效力",
+            "生效中；现行有效",
+            "生效；在实施中"
+          ],
+          "answerIndex": 3,
+          "location": "Section B L段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-024",
+          "word": "go without",
+          "pos": "phr.",
+          "correct": "没有…也能应付；将就",
+          "options": [
+            "没有…也行；勉强过",
+            "没有…也能应付；将就",
+            "将就；凑合",
+            "凑合；勉强应付"
+          ],
+          "answerIndex": 1,
+          "location": "Section B H段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-025",
+          "word": "brutal",
+          "pos": "adj.",
+          "correct": "残酷的；无情的",
+          "options": [
+            "野蛮的；残暴的",
+            "残酷的；无情的",
+            "无情的；冷酷的",
+            "冷酷的；冷血"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-026",
+          "word": "rely on",
+          "pos": "phr.",
+          "correct": "依靠；依赖",
+          "options": [
+            "依靠；依赖",
+            "凭借；借助",
+            "依赖；仰赖",
+            "仰仗；倚仗"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-027",
+          "word": "financial",
+          "pos": "adj.",
+          "correct": "财务的；金融的",
+          "options": [
+            "金融的；金融领域",
+            "财政的；财政上的",
+            "财务的；金融的",
+            "财务的；理财的"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-028",
+          "word": "crash course",
+          "pos": "n.",
+          "correct": "速成课；速成班",
+          "options": [
+            "速成课；速成班",
+            "速成课程；快速课程",
+            "速成班；短期速成",
+            "短期强化课；强化课程"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-029",
+          "word": "ignorance",
+          "pos": "n.",
+          "correct": "无知；愚昧",
+          "options": [
+            "无知；一无所知",
+            "愚昧；蒙昧",
+            "无知；愚昧",
+            "蒙昧；不开化"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-030",
+          "word": "compulsory",
+          "pos": "adj.",
+          "correct": "义务的；必修的",
+          "options": [
+            "义务性的；义务制",
+            "必修的；必选",
+            "强制的；强制性的",
+            "义务的；必修的"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第6段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-031",
+          "word": "integrate",
+          "pos": "v.",
+          "correct": "整合；使融入",
+          "options": [
+            "整合；统合",
+            "融合；融汇",
+            "使一体化；一体化",
+            "整合；使融入"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第7段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-032",
+          "word": "look after",
+          "pos": "phr.",
+          "correct": "照顾；照料",
+          "options": [
+            "照顾；照料",
+            "看管；照管",
+            "照料；照看",
+            "照看；看护"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第9段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-033",
+          "word": "distress",
+          "pos": "n.",
+          "correct": "痛苦；苦恼",
+          "options": [
+            "痛苦；苦楚",
+            "苦恼；烦恼",
+            "痛苦；苦恼",
+            "忧伤；悲伤"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-034",
+          "word": "comfort",
+          "pos": "v.",
+          "correct": "安慰；抚慰",
+          "options": [
+            "抚慰；宽慰",
+            "安慰；抚慰",
+            "宽慰；劝慰",
+            "安慰；慰藉"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-035",
+          "word": "delight",
+          "pos": "v.",
+          "correct": "使高兴；使愉悦",
+          "options": [
+            "使欣喜；使喜悦",
+            "使高兴；使愉悦",
+            "使欢喜；使开心",
+            "使愉悦；使欢欣"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-036",
+          "word": "tropical",
+          "pos": "adj.",
+          "correct": "热带的",
+          "options": [
+            "热带雨林的；热带产",
+            "热带气候的；热带型",
+            "热带地区的；热带性",
+            "热带的"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-037",
+          "word": "prosper",
+          "pos": "v.",
+          "correct": "繁荣；兴旺",
+          "options": [
+            "发达；发达兴旺",
+            "昌盛；繁盛",
+            "繁荣；兴旺",
+            "兴旺；兴盛"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-038",
+          "word": "habitat",
+          "pos": "n.",
+          "correct": "栖息地；生境",
+          "options": [
+            "栖息地；生境",
+            "栖息环境；生存环境",
+            "栖居地；栖息场所",
+            "生境；生境环境"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-039",
+          "word": "crisis",
+          "pos": "n.",
+          "correct": "危机；危急关头",
+          "options": [
+            "危机；危急关头",
+            "危局；危难",
+            "危急；危急时刻",
+            "危机；难关"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-040",
+          "word": "skyrocket",
+          "pos": "v.",
+          "correct": "飞涨；猛增",
+          "options": [
+            "飙升；急剧上升",
+            "飞涨；猛增",
+            "暴涨；猛涨",
+            "猛增；激增"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-2-041",
+          "word": "new energy vehicle",
+          "pos": "n.",
+          "correct": "新能源汽车",
+          "options": [
+            "新能源汽车",
+            "新能源乘用车；电动乘用车",
+            "清洁能源汽车；清洁汽车",
+            "新能源车；新能源车型"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-042",
+          "word": "annual output",
+          "pos": "n.",
+          "correct": "年产量",
+          "options": [
+            "年度产量；年产",
+            "年产量",
+            "年产出；年度产出",
+            "年产；年生产量"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-043",
+          "word": "market share",
+          "pos": "n.",
+          "correct": "市场份额；市场占有率",
+          "options": [
+            "市场占有率；市占率",
+            "市场份额占比；占有份额",
+            "市场比重；市场占比",
+            "市场份额；市场占有率"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-044",
+          "word": "export",
+          "pos": "n.",
+          "correct": "出口；出口量",
+          "options": [
+            "输出；输出量",
+            "出口；出口量",
+            "外销；外销量",
+            "出口量；输出量"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-045",
+          "word": "policy",
+          "pos": "n.",
+          "correct": "政策；方针",
+          "options": [
+            "施策；施政方针",
+            "政策；方针",
+            "方针；路线",
+            "政策；政策措施"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-046",
+          "word": "technological innovation",
+          "pos": "n.",
+          "correct": "技术创新",
+          "options": [
+            "科技创新；技术革新",
+            "技术革新；技术变革",
+            "技术研发创新；研发创新",
+            "技术创新"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-047",
+          "word": "competitiveness",
+          "pos": "n.",
+          "correct": "竞争力",
+          "options": [
+            "竞争优势；竞争性",
+            "竞争优势；竞争实力",
+            "竞争力",
+            "竞争能力；竞争实力"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-048",
+          "word": "domestic",
+          "pos": "adj.",
+          "correct": "国内的；本国的",
+          "options": [
+            "境内；境内的",
+            "本国的；本国境内",
+            "国内的；本国的",
+            "内地的；国内地区"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-049",
+          "word": "contribute",
+          "pos": "v.",
+          "correct": "贡献；作出贡献",
+          "options": [
+            "作出贡献；贡献出",
+            "贡献；作出贡献",
+            "出力；贡献力量",
+            "奉献；献出"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-2-050",
+          "word": "rapidly",
+          "pos": "adv.",
+          "correct": "迅速地；快速地",
+          "options": [
+            "快速地；快速",
+            "飞速地；飞速",
+            "迅速地；快速地",
+            "迅猛；迅猛地"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    },
+    {
+      "id": "2024-12-3",
+      "label": "2024年12月第3套",
+      "items": [
+        {
+          "id": "2024-12-3-001",
+          "word": "realistic",
+          "pos": "adj.",
+          "correct": "逼真的；现实的",
+          "options": [
+            "逼真的；写实的",
+            "逼真的；现实的",
+            "写实的；栩栩如生的",
+            "真实的；酷似真人的"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-002",
+          "word": "flexible",
+          "pos": "adj.",
+          "correct": "灵活的；柔韧的",
+          "options": [
+            "柔韧的；易弯曲的",
+            "灵活的；柔韧的",
+            "弹性的；有弹性的",
+            "灵活的；可变通的"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-003",
+          "word": "imitate",
+          "pos": "v.",
+          "correct": "模仿；仿效",
+          "options": [
+            "模仿；仿照",
+            "仿效；效仿",
+            "模拟；仿真",
+            "模仿；仿效"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-004",
+          "word": "participant",
+          "pos": "n.",
+          "correct": "参与者；参加者",
+          "options": [
+            "参与者；参加者",
+            "参加者；参与方",
+            "受试者；实验对象",
+            "参加者；参赛者"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-005",
+          "word": "underestimate",
+          "pos": "v.",
+          "correct": "低估；估计不足",
+          "options": [
+            "低估；估计不足",
+            "估计过低；低估其价值",
+            "轻视；小看",
+            "低估；看轻"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-006",
+          "word": "extent",
+          "pos": "n.",
+          "correct": "程度；范围",
+          "options": [
+            "程度；范围",
+            "限度；程度大小",
+            "范围；广度",
+            "程度；幅度"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-007",
+          "word": "artificial",
+          "pos": "adj.",
+          "correct": "人造的；人工的",
+          "options": [
+            "人工的；非天然的",
+            "人造的；人工制造",
+            "合成的；人造合成",
+            "人造的；人工的"
+          ],
+          "answerIndex": 3,
+          "location": "Section A 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-008",
+          "word": "assess",
+          "pos": "v.",
+          "correct": "评估；评定",
+          "options": [
+            "评估；评定",
+            "评估；估价",
+            "估量；衡量",
+            "评定；评判"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-009",
+          "word": "accurate",
+          "pos": "adj.",
+          "correct": "准确的；精确的",
+          "options": [
+            "精确的；精密的",
+            "准确的；精确的",
+            "准确的；精准的",
+            "精准的；无误的"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-010",
+          "word": "offender",
+          "pos": "n.",
+          "correct": "罪犯；违法者",
+          "options": [
+            "犯罪者；犯罪人",
+            "罪犯；违法者",
+            "违法者；犯法者",
+            "作案人；行凶者"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第6段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-011",
+          "word": "pass off",
+          "pos": "phr.",
+          "correct": "冒充；假装",
+          "options": [
+            "装扮；化装",
+            "冒充；假装",
+            "假扮；乔装",
+            "掩饰；遮掩"
+          ],
+          "answerIndex": 1,
+          "location": "Section A 第6段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-012",
+          "word": "pose as",
+          "pos": "phr.",
+          "correct": "冒充；假扮",
+          "options": [
+            "冒充；假扮",
+            "冒充；假冒",
+            "佯装；装成",
+            "假扮；扮作"
+          ],
+          "answerIndex": 0,
+          "location": "Section A 第7段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-013",
+          "word": "achievable",
+          "pos": "adj.",
+          "correct": "可实现的；可达到的",
+          "options": [
+            "可达到的；能达到",
+            "可完成的；可达成",
+            "能达到的；做得到",
+            "可实现的；可达到的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-014",
+          "word": "challenging",
+          "pos": "adj.",
+          "correct": "有挑战性的；艰巨的",
+          "options": [
+            "艰巨的；艰难",
+            "有挑战性的；艰巨的",
+            "困难的；不易的",
+            "有难度的；难度大"
+          ],
+          "answerIndex": 1,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-015",
+          "word": "fulfilling",
+          "pos": "adj.",
+          "correct": "令人满足的；有成就感的",
+          "options": [
+            "令人满足的；有成就感的",
+            "充实的；充实满足",
+            "令人满意的；心满意足",
+            "有成就感的；成就感强"
+          ],
+          "answerIndex": 0,
+          "location": "Section B A段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-016",
+          "word": "assume",
+          "pos": "v.",
+          "correct": "假定；认为",
+          "options": [
+            "假定；假设",
+            "假设；设想",
+            "假定；认为",
+            "设想；臆断"
+          ],
+          "answerIndex": 2,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-017",
+          "word": "strategy",
+          "pos": "n.",
+          "correct": "策略；战略",
+          "options": [
+            "谋略；计谋",
+            "策略；战略",
+            "战略；方略",
+            "策略；对策"
+          ],
+          "answerIndex": 1,
+          "location": "Section B B段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-018",
+          "word": "necessarily",
+          "pos": "adv.",
+          "correct": "必然地；一定",
+          "options": [
+            "一定；势必",
+            "势必；必然如此",
+            "必定；必然",
+            "必然地；一定"
+          ],
+          "answerIndex": 3,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-019",
+          "word": "progress",
+          "pos": "n.",
+          "correct": "进步；进展",
+          "options": [
+            "进步；进展",
+            "推进；进展程度",
+            "进步；长进",
+            "进展；进度"
+          ],
+          "answerIndex": 0,
+          "location": "Section B C段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-020",
+          "word": "deliberate",
+          "pos": "adj.",
+          "correct": "刻意的；故意的",
+          "options": [
+            "有意的；有意为之",
+            "成心的；刻意为之",
+            "故意的；存心的",
+            "刻意的；故意的"
+          ],
+          "answerIndex": 3,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-021",
+          "word": "repetition",
+          "pos": "n.",
+          "correct": "重复；反复",
+          "options": [
+            "反复进行；重复次数",
+            "重做；重复做",
+            "重复；反复",
+            "反复；重复动作"
+          ],
+          "answerIndex": 2,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-022",
+          "word": "intention",
+          "pos": "n.",
+          "correct": "意图；目的",
+          "options": [
+            "意图；意向",
+            "意向；心思",
+            "意图；目的",
+            "目的；用意"
+          ],
+          "answerIndex": 2,
+          "location": "Section B D段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-023",
+          "word": "prioritize",
+          "pos": "v.",
+          "correct": "优先考虑；优先处理",
+          "options": [
+            "优先考虑；优先处理",
+            "优先处理；先办",
+            "优先对待；排在前面",
+            "置于优先；优先安排"
+          ],
+          "answerIndex": 0,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-024",
+          "word": "inaction",
+          "pos": "n.",
+          "correct": "不作为；无行动",
+          "options": [
+            "无行动；没有行动",
+            "消极无为；袖手旁观",
+            "不作为；无所作为",
+            "不作为；无行动"
+          ],
+          "answerIndex": 3,
+          "location": "Section B F段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-025",
+          "word": "interaction",
+          "pos": "n.",
+          "correct": "互动；相互作用",
+          "options": [
+            "互动；相互作用",
+            "交互；交互作用",
+            "互动；交互",
+            "相互作用；相互影响"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-026",
+          "word": "automate",
+          "pos": "v.",
+          "correct": "使自动化",
+          "options": [
+            "自动控制；自动处理",
+            "使自动化",
+            "自动操作；自动运行",
+            "自动执行；自动运作"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-027",
+          "word": "misuse",
+          "pos": "n.",
+          "correct": "误用；滥用",
+          "options": [
+            "滥用；胡乱使用",
+            "不当使用；错误使用",
+            "误用；滥用",
+            "误用；使用不当"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-028",
+          "word": "manufacturer",
+          "pos": "n.",
+          "correct": "制造商；生产商",
+          "options": [
+            "厂商；制造企业",
+            "生产商；制造厂商",
+            "制造商；生产商",
+            "制造者；生产企业"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 1 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-029",
+          "word": "consent",
+          "pos": "n.",
+          "correct": "同意；许可",
+          "options": [
+            "准许；允准",
+            "同意；许可",
+            "同意；首肯",
+            "许可；准许"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-030",
+          "word": "fatigue",
+          "pos": "n.",
+          "correct": "疲劳；疲倦",
+          "options": [
+            "劳累；疲劳感",
+            "疲乏；劳累",
+            "疲倦；疲乏",
+            "疲劳；疲倦"
+          ],
+          "answerIndex": 3,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-031",
+          "word": "malfunction",
+          "pos": "v.",
+          "correct": "发生故障；失灵",
+          "options": [
+            "发生故障；失灵",
+            "失灵；出故障",
+            "故障；运转失常",
+            "出故障；发生异常"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-032",
+          "word": "in motion",
+          "pos": "phr.",
+          "correct": "在运动中；行驶中",
+          "options": [
+            "行驶中；行进中",
+            "在运动中；行驶中",
+            "运动中；移动中",
+            "运转中；运行中"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 1 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-033",
+          "word": "publicity",
+          "pos": "n.",
+          "correct": "宣传；公众关注",
+          "options": [
+            "宣传；公众关注",
+            "曝光；媒体曝光",
+            "公众关注；舆论关注",
+            "宣传；宣扬"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-034",
+          "word": "myth",
+          "pos": "n.",
+          "correct": "误区；神话",
+          "options": [
+            "迷思；错误认识",
+            "神话；虚构故事",
+            "误区；神话",
+            "错误观念；误解"
+          ],
+          "answerIndex": 2,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-035",
+          "word": "deficiency",
+          "pos": "n.",
+          "correct": "缺乏；不足",
+          "options": [
+            "缺乏；匮乏",
+            "缺乏；不足",
+            "不足；欠缺",
+            "缺少；短缺"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第3段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-036",
+          "word": "in search of",
+          "pos": "phr.",
+          "correct": "寻找；寻求",
+          "options": [
+            "寻找；寻求",
+            "寻找；找寻",
+            "寻求；谋求",
+            "寻觅；探索"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第1段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-037",
+          "word": "contrary to",
+          "pos": "phr.",
+          "correct": "与…相反",
+          "options": [
+            "与…相反",
+            "与…相悖；违背",
+            "违背；违反",
+            "与…背道而驰"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第2段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-038",
+          "word": "in need of",
+          "pos": "phr.",
+          "correct": "需要；急需",
+          "options": [
+            "有待；尚待",
+            "需要；急需",
+            "需要；有…的需要",
+            "急需；亟需"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第4段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-039",
+          "word": "vary depending on",
+          "pos": "phr.",
+          "correct": "随…而变化",
+          "options": [
+            "视…而定；取决于",
+            "随…而变化",
+            "因…而异；视…而定",
+            "随…不同而变化"
+          ],
+          "answerIndex": 1,
+          "location": "Section C Passage 2 第5段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-040",
+          "word": "miss out on",
+          "pos": "phr.",
+          "correct": "错过；失去…的机会",
+          "options": [
+            "错过；失去…的机会",
+            "失去…的机会；失掉",
+            "与…失之交臂",
+            "错失；错过机会"
+          ],
+          "answerIndex": 0,
+          "location": "Section C Passage 2 第10段",
+          "source": "reading"
+        },
+        {
+          "id": "2024-12-3-041",
+          "word": "digital technology",
+          "pos": "n.",
+          "correct": "数字技术",
+          "options": [
+            "数字技术",
+            "数字化技术；数字化的技术",
+            "信息技术；数字信息技术",
+            "数码技术；数字科技"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-042",
+          "word": "multimedia",
+          "pos": "n.",
+          "correct": "多媒体",
+          "options": [
+            "综合媒体；多媒体综合",
+            "多媒介；多种媒介",
+            "多媒体技术；多媒体手段",
+            "多媒体"
+          ],
+          "answerIndex": 3,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-043",
+          "word": "exhibition center",
+          "pos": "n.",
+          "correct": "展览中心",
+          "options": [
+            "展览中心",
+            "展馆；展览馆",
+            "陈列中心；展示场馆",
+            "展示中心；展陈中心"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-044",
+          "word": "conservation",
+          "pos": "n.",
+          "correct": "保护；保存",
+          "options": [
+            "保存；保全",
+            "保护；保存",
+            "保护；保育",
+            "养护；维护"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-045",
+          "word": "appreciate",
+          "pos": "v.",
+          "correct": "欣赏；鉴赏",
+          "options": [
+            "欣赏；玩赏",
+            "欣赏；鉴赏",
+            "鉴赏；赏鉴",
+            "赏析；品鉴"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-046",
+          "word": "shorten",
+          "pos": "v.",
+          "correct": "缩短；使变短",
+          "options": [
+            "缩短；使变短",
+            "缩短；使缩短",
+            "压缩；压短",
+            "缩减；减短"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-047",
+          "word": "alleviate",
+          "pos": "v.",
+          "correct": "减轻；缓解",
+          "options": [
+            "减轻；缓解",
+            "缓和；舒缓",
+            "缓解；缓和",
+            "减轻；减缓"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-048",
+          "word": "impact",
+          "pos": "n.",
+          "correct": "影响；冲击",
+          "options": [
+            "效应；效果",
+            "冲击；撞击",
+            "影响；冲击",
+            "影响；作用"
+          ],
+          "answerIndex": 2,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-049",
+          "word": "heritage",
+          "pos": "n.",
+          "correct": "遗产；传统",
+          "options": [
+            "传承；传统遗产",
+            "遗产；传统",
+            "文化遗产；文化遗存",
+            "遗存；历史遗存"
+          ],
+          "answerIndex": 1,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        },
+        {
+          "id": "2024-12-3-050",
+          "word": "properly",
+          "pos": "adv.",
+          "correct": "妥善地；适当地",
+          "options": [
+            "妥善地；适当地",
+            "妥当地；妥善",
+            "得当地；得体地",
+            "适当地；恰当"
+          ],
+          "answerIndex": 0,
+          "location": "Part IV Translation 主题词",
+          "source": "translation"
+        }
+      ]
+    }
+  ]
+}

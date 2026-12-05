@@ -1,0 +1,11 @@
+{
+  "name": "CET4 Word Quiz",
+  "short_name": "CET4 Quiz",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F8FF",
+  "theme_color": "#2F6BFF",
+  "description": "A focused CET-4 vocabulary quiz.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}

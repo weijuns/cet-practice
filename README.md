@@ -1,0 +1,83 @@
+# CET 练习
+
+A local-first CET-4 vocabulary quiz app built with Flutter.
+
+## Goal
+
+- Cover the last three years of CET-4 papers: **2023.12 – 2026.06**, 3 sets per session, **18 sets**.
+- Each set has **50 key words/phrases** selected from the reading sections plus the translation prompt.
+- Quiz format: one English word/phrase + **four Chinese options**; three are near-synonym/confusable translations, one is correct.
+- No audio at this stage.
+- UI: FlClash-inspired blue/white Material 3, no dynamic color.
+- First target: **Flutter Web** for speed; the same codebase is macOS-ready.
+
+## Repo layout
+
+```
+app/        Flutter app (Web first, macOS-ready)
+data/       Generated word data (JSON + Markdown)
+pipeline/   Scripts for extracting text and selecting words
+docs/       Design notes and decisions
+```
+
+## Data format
+
+`app/assets/words.json`:
+
+```json
+{
+  "version": 1,
+  "papers": [
+    {
+      "id": "2026-06-2",
+      "label": "2026年6月第2套",
+      "items": [
+        {
+          "id": "2026-06-2-001",
+          "word": "abandon",
+          "pos": "v.",
+          "correct": "放弃；抛弃",
+          "options": ["放弃；抛弃", "采用；采纳", "调整；适应", "申请；请求"],
+          "answerIndex": 0,
+          "location": "Section C Passage 1 第2段",
+          "source": "reading"
+        }
+      ]
+    }
+  ]
+}
+```
+
+## Run
+
+```bash
+cd app
+flutter pub get
+flutter run -d chrome
+```
+
+For macOS later:
+
+```bash
+cd app
+flutter create --platforms=macos .
+flutter run -d macos
+```
+
+The `macos/` runner is not generated yet. Requires full Xcode.
+
+## Current status
+
+- 18 papers, 900 quiz items generated and validated.
+- Flutter Web release build verified (`flutter analyze`, `flutter test`, `flutter build web`).
+- No audio yet; no spaced-repetition scheduler yet.
+
+## Copyright
+
+The repository ships **word lists only**: target words, meanings, locations, and quiz options.
+It does **not** ship CET-4 reading passages, listening scripts, or other exam text.
+Users should study from legally obtained copies of the papers.
+
+## License
+
+Code: MIT. Data: for personal study; sources and licenses are documented in `data/`.
