@@ -45,6 +45,19 @@ void main() {
     expect(find.text('回答正确'), findsOneWidget);
     expect(find.text('句子翻译'), findsOneWidget);
     expect(find.text('这个新颖的想法受到了大家的欢迎。'), findsOneWidget);
+
+    final Text translation = tester.widget<Text>(
+      find.byKey(const ValueKey('sentence-translation')),
+    );
+    final TextSpan span = translation.textSpan! as TextSpan;
+    expect(
+      span.children!.whereType<TextSpan>().any(
+            (TextSpan child) =>
+                child.text == '新颖的' &&
+                child.style?.color == AppColors.primaryDeep,
+          ),
+      isTrue,
+    );
     expect(find.text('查看结果'), findsOneWidget);
   });
 

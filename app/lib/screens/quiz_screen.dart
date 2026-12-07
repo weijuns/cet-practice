@@ -944,8 +944,11 @@ class _SentenceCard extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 4),
-            Text(
-              item.sentenceZh,
+            Text.rich(
+              TextSpan(
+                children: _translationSpans(item.sentenceZh, item.correct),
+              ),
+              key: const ValueKey('sentence-translation'),
               style: const TextStyle(
                 color: AppColors.inkSoft,
                 fontSize: 12.5,
@@ -1013,4 +1016,91 @@ List<TextSpan> _sentenceSpans(String sentence, String word) {
     }
   }
   return <TextSpan>[TextSpan(text: sentence)];
+}
+
+const String _zhStopChars = '的地得了一着过为是在有无不一和与及或等使对把被而其所于中上下';
+
+/// Highlights the Chinese equivalent of the target word inside its translation.
+///
+/// The translation is generated independently, so it will not always reuse the
+/// exact dictionary wording. We take the longest meaningful fragment shared by
+/// the item's Chinese meaning and the translated sentence.
+List<TextSpan> _translationSpans(String translation, String correct) {
+  if (translation.isEmpty) return <TextSpan>[TextSpan(text: translation)];
+
+  final String cleaned = correct.replaceAll(RegExp(r'[（(][^）)]*[）)]'), '');
+  final Set<String> candidates = <String>{};
+  for (final String raw in cleaned.split(RegExp(r'[；;、，,/／|]'))) {
+    final String segment = raw.trim();
+    if (segment.isEmpty) continue;
+    candidates.add(segment);
+    for (final String part in segment.split('…')) {
+      final String trimmed = part.trim();
+      if (trimmed.isNotEmpty) candidates.add(trimmed);
+    }
+    final String stripped = segment.replaceAll(RegExp(r'[的地得]$'), '');
+    if (stripped.isNotEmpty) candidates.add(stripped);
+  }
+
+  var bestLength = 0;
+  var bestStart = -1;
+  var bestText = '';
+  for (final String candidate in candidates) {
+    final int maxLength = candidate.length;
+    for (var length = maxLength; length >= 1; length--) {
+      // A single character is only safe when the candidate itself is short;
+      // otherwise every translation containing "的" would light up.
+      if (length == 1 && maxLength > 2) continue;
+      for (var start = 0; start + length <= maxLength; start++) {
+        final String fragment = candidate.substring(start, start + length);
+        if (length == 1 && _zhStopChars.contains(fragment)) continue;
+        final int index = translation.indexOf(fragment);
+        if (index < 0) continue;
+        if (length > bestLength ||
+            (length == bestLength && (bestStart < 0 || index < bestStart))) {
+          bestLength = length;
+          bestStart = index;
+          bestText = fragment;
+        }
+        break;
+      }
+    }
+  }
+
+  if (bestStart < 0 || bestText.isEmpty) {
+    return <TextSpan>[TextSpan(text: translation)];
+  }
+
+  // A one-character match (e.g. "苦" in "苦味") reads better when the whole
+  // two-character Chinese word is highlighted.
+  if (bestText.length == 1) {
+    final int end = bestStart + 1;
+    if (end < translation.length &&
+        _isCjk(translation[end]) &&
+        !_zhStopChars.contains(translation[end])) {
+      bestText = translation.substring(bestStart, end + 1);
+    } else if (bestStart > 0 &&
+        _isCjk(translation[bestStart - 1]) &&
+        !_zhStopChars.contains(translation[bestStart - 1])) {
+      bestStart -= 1;
+      bestText = translation.substring(bestStart, bestStart + 2);
+    }
+  }
+
+  return <TextSpan>[
+    TextSpan(text: translation.substring(0, bestStart)),
+    TextSpan(
+      text: bestText,
+      style: const TextStyle(
+        color: AppColors.primaryDeep,
+        fontWeight: FontWeight.w800,
+      ),
+    ),
+    TextSpan(text: translation.substring(bestStart + bestText.length)),
+  ];
+}
+
+bool _isCjk(String char) {
+  final int code = char.codeUnitAt(0);
+  return code >= 0x4E00 && code <= 0x9FFF;
 }
