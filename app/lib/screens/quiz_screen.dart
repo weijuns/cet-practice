@@ -70,7 +70,7 @@ class _QuizScreenState extends State<QuizScreen> {
 
   void _speakCurrent() {
     if (widget.items.isEmpty) return;
-    TtsService.instance.speak(_current.word);
+    TtsService.instance.speak(_current.word, audio: _current.audio);
   }
 
   void _recount() {

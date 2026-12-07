@@ -22,6 +22,7 @@ Generated CET-4 vocabulary quiz data.
   "location": "Section C Passage 1 第2段",
   "source": "reading",
   "ipa": "əˈbændən",
+  "audio": "https://dict.youdao.com/dictvoice?audio=abandon&type=1",
   "sentence": "Example sentence containing the target word.",
   "sentenceZh": "包含该词的例句翻译。"
 }
@@ -41,8 +42,15 @@ no sentence by design.
 ## Pronunciation data
 
 `ipa` is populated for all 900 items. Single words use the CET-4 syllabus
-transcription; phrases are joined from their component words. The app reads the
-word aloud when a question opens and when the word is tapped.
+transcription; phrases are joined from their component words.
+
+`audio` points to a UK-English pronunciation. Most items use Youdao
+Dictionary's `dictvoice` endpoint (`type=1`), so every word comes from the same
+voice. Two phrases that the endpoint rejects (`reflect well on`,
+`vary depending on`) use short clips spliced from the same Youdao voice and
+bundled under `app/assets/audio/`. The app plays the clip when a question opens
+and replays it when the word is tapped; if the network is unavailable it falls
+back to the system TTS engine.
 
 ## Sources
 

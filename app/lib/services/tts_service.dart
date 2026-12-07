@@ -1,11 +1,12 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
-/// Thin wrapper around the platform text-to-speech engine.
+import 'audio_player.dart';
+
+/// Plays the bundled pronunciation for a word.
 ///
-/// Web uses the browser SpeechSynthesis API. Desktop and mobile use the
-/// platform voice. All failures are swallowed: a missing voice or a browser
-/// autoplay block should never break the quiz.
+/// On web the MP3 is played directly; if the browser blocks playback or the
+/// asset is missing, it falls back to the platform text-to-speech engine.
 class TtsService {
   TtsService._();
 
@@ -30,9 +31,18 @@ class TtsService {
     }
   }
 
-  Future<void> speak(String text) async {
+  Future<void> speak(String text, {String audio = ''}) async {
     final String value = text.trim();
     if (value.isEmpty) return;
+
+    if (audio.isNotEmpty) {
+      final bool played = await playAudio(audio);
+      if (played) return;
+      // On web the browser voice is the robotic fallback the bundled audio is
+      // meant to replace; stay silent instead and let the next tap retry.
+      if (kIsWeb) return;
+    }
+
     try {
       if (!_configured) await _configure();
       await _tts.stop();
@@ -43,6 +53,7 @@ class TtsService {
   }
 
   Future<void> stop() async {
+    await stopAudio();
     try {
       await _tts.stop();
     } catch (_) {

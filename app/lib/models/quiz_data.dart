@@ -93,6 +93,7 @@ class WordItem {
     required this.location,
     required this.source,
     this.ipa = '',
+    this.audio = '',
     this.sentence = '',
     this.sentenceZh = '',
   });
@@ -106,6 +107,7 @@ class WordItem {
   final String location;
   final String source;
   final String ipa;
+  final String audio;
   final String sentence;
   final String sentenceZh;
 
@@ -145,6 +147,7 @@ class WordItem {
       location: _optionalString(json, 'location'),
       source: _optionalString(json, 'source'),
       ipa: _optionalString(json, 'ipa'),
+      audio: _optionalString(json, 'audio'),
       sentence: _optionalString(json, 'sentence'),
       sentenceZh: _optionalString(json, 'sentenceZh'),
     );
