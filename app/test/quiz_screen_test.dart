@@ -17,6 +17,7 @@ void main() {
       answerIndex: 1,
       location: 'Section B D段',
       source: 'reading',
+      ipa: 'ˈnɒvl',
       sentence: 'The novel idea was welcomed by everyone.',
       sentenceZh: '这个新颖的想法受到了大家的欢迎。',
     );
@@ -37,8 +38,18 @@ void main() {
       ),
     );
 
-    expect(find.text('novel'), findsOneWidget);
     expect(find.text('原文例句'), findsOneWidget);
+
+    final Text wordText = tester.widget<Text>(
+      find.byKey(const ValueKey('quiz-word')),
+    );
+    final TextSpan wordSpan = wordText.textSpan! as TextSpan;
+    expect(
+      wordSpan.children!.whereType<TextSpan>().any(
+            (TextSpan child) => child.text?.contains('ˈnɒvl') ?? false,
+          ),
+      isTrue,
+    );
     await tester.tap(find.text('新颖的；新奇的'));
     await tester.pumpAndSettle();
 
@@ -121,14 +132,14 @@ void main() {
       ),
     );
 
-    expect(find.text('beta'), findsOneWidget);
+    expect(find.textContaining('beta'), findsOneWidget);
     expect(find.text('回答错误'), findsOneWidget);
 
     await tester.ensureVisible(find.text('上一题'));
     await tester.tap(find.text('上一题'));
     await tester.pumpAndSettle();
 
-    expect(find.text('alpha'), findsOneWidget);
+    expect(find.textContaining('alpha'), findsOneWidget);
     expect(find.text('回答正确'), findsOneWidget);
   });
 }

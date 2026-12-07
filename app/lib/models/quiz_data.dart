@@ -92,6 +92,7 @@ class WordItem {
     required this.answerIndex,
     required this.location,
     required this.source,
+    this.ipa = '',
     this.sentence = '',
     this.sentenceZh = '',
   });
@@ -104,6 +105,7 @@ class WordItem {
   final int answerIndex;
   final String location;
   final String source;
+  final String ipa;
   final String sentence;
   final String sentenceZh;
 
@@ -142,6 +144,7 @@ class WordItem {
       answerIndex: answerIndex,
       location: _optionalString(json, 'location'),
       source: _optionalString(json, 'source'),
+      ipa: _optionalString(json, 'ipa'),
       sentence: _optionalString(json, 'sentence'),
       sentenceZh: _optionalString(json, 'sentenceZh'),
     );

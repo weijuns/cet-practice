@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../models/quiz_data.dart';
 import '../services/progress_store.dart';
+import '../services/tts_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
 import 'result_screen.dart';
@@ -55,12 +56,21 @@ class _QuizScreenState extends State<QuizScreen> {
       _selectedIndex = _answers[_current.id];
       _recount();
     }
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _speakCurrent();
+    });
   }
 
   @override
   void dispose() {
+    TtsService.instance.stop();
     _scrollController.dispose();
     super.dispose();
+  }
+
+  void _speakCurrent() {
+    if (widget.items.isEmpty) return;
+    TtsService.instance.speak(_current.word);
   }
 
   void _recount() {
@@ -112,6 +122,7 @@ class _QuizScreenState extends State<QuizScreen> {
     if (!widget.retryMode) {
       widget.store.updateCurrentIndex(widget.paper.id, index);
     }
+    _speakCurrent();
     _scrollToTop();
   }
 
@@ -421,17 +432,58 @@ class _QuizScreenState extends State<QuizScreen> {
             ],
           ),
           const SizedBox(height: 24),
-          Text(
-            item.word,
-            textAlign: TextAlign.center,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(
-              color: AppColors.ink,
-              fontSize: wordSize,
-              fontWeight: FontWeight.w800,
-              letterSpacing: -0.8,
-              height: 1.25,
+          Semantics(
+            button: true,
+            label: '朗读 ${item.word}',
+            child: InkWell(
+              onTap: _speakCurrent,
+              borderRadius: BorderRadius.circular(16),
+              child: Padding(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                child: Text.rich(
+                  TextSpan(
+                    children: <InlineSpan>[
+                      TextSpan(
+                        text: item.word,
+                        style: TextStyle(
+                          color: AppColors.ink,
+                          fontSize: wordSize,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: -0.8,
+                          height: 1.25,
+                        ),
+                      ),
+                      if (item.ipa.isNotEmpty)
+                        TextSpan(
+                          text: '  /${item.ipa}/',
+                          style: const TextStyle(
+                            color: AppColors.muted,
+                            fontSize: 15,
+                            fontWeight: FontWeight.w500,
+                            letterSpacing: 0,
+                            height: 1.4,
+                          ),
+                        ),
+                      const WidgetSpan(
+                        alignment: PlaceholderAlignment.middle,
+                        child: Padding(
+                          padding: EdgeInsets.only(left: 8),
+                          child: Icon(
+                            Icons.volume_up_rounded,
+                            size: 20,
+                            color: AppColors.primary,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                  key: const ValueKey('quiz-word'),
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ),
             ),
           ),
           if (item.pos.isNotEmpty) ...<Widget>[

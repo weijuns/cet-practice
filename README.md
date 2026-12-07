@@ -10,7 +10,7 @@ A local-first CET-4 vocabulary quiz app built with Flutter.
 - Each set has **50 key words/phrases** selected from the reading sections plus the translation prompt.
 - Each reading item can show the **exam sentence** where it appears, with the target word highlighted, plus a Chinese translation after answering.
 - Quiz format: one English word/phrase + **four Chinese options**; three are near-synonym/confusable translations, one is correct.
-- No audio at this stage.
+- IPA is shown next to each word; pronunciation uses the platform text-to-speech voice and replays on tap.
 - UI: FlClash-inspired blue/white Material 3, no dynamic color.
 - First target: **Flutter Web** for speed; the same codebase is macOS-ready.
 
@@ -44,6 +44,7 @@ docs/       Design notes and decisions
           "answerIndex": 0,
           "location": "Section C Passage 1 第2段",
           "source": "reading",
+          "ipa": "əˈbændən",
           "sentence": "Example exam sentence containing the target word.",
           "sentenceZh": "包含该词的例句翻译。"
         }
@@ -76,8 +77,10 @@ The `macos/` runner is not generated yet. Requires full Xcode.
 - 18 papers, 900 quiz items generated and validated.
 - 732 reading items include the exam sentence, highlighted target word, Chinese
   translation, and source location.
+- Every item has an IPA transcription; the word is spoken when a question opens
+  and can be replayed by tapping it.
 - Flutter Web release build verified (`flutter analyze`, `flutter test`, `flutter build web`).
-- No audio yet; no spaced-repetition scheduler yet.
+- No spaced-repetition scheduler yet.
 
 ## Copyright
 

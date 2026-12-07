@@ -21,6 +21,7 @@ Generated CET-4 vocabulary quiz data.
   "answerIndex": 0,
   "location": "Section C Passage 1 第2段",
   "source": "reading",
+  "ipa": "əˈbændən",
   "sentence": "Example sentence containing the target word.",
   "sentenceZh": "包含该词的例句翻译。"
 }
@@ -36,6 +37,12 @@ plus a Chinese translation.
 The remaining 5 items are words that appear only in the word bank and never in
 the passage, so there is no exam sentence to show. Translation-prompt items have
 no sentence by design.
+
+## Pronunciation data
+
+`ipa` is populated for all 900 items. Single words use the CET-4 syllabus
+transcription; phrases are joined from their component words. The app reads the
+word aloud when a question opens and when the word is tapped.
 
 ## Sources
 
