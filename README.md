@@ -43,7 +43,9 @@ docs/       Design notes and decisions
           "options": ["放弃；抛弃", "采用；采纳", "调整；适应", "申请；请求"],
           "answerIndex": 0,
           "location": "Section C Passage 1 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Example exam sentence containing the target word.",
+          "sentenceZh": "包含该词的例句翻译。"
         }
       ]
     }
@@ -72,14 +74,17 @@ The `macos/` runner is not generated yet. Requires full Xcode.
 ## Current status
 
 - 18 papers, 900 quiz items generated and validated.
+- 732 reading items include the exam sentence, highlighted target word, Chinese
+  translation, and source location.
 - Flutter Web release build verified (`flutter analyze`, `flutter test`, `flutter build web`).
 - No audio yet; no spaced-repetition scheduler yet.
 
 ## Copyright
 
-The repository ships **word lists only**: target words, meanings, locations, and quiz options.
-It does **not** ship CET-4 reading passages, listening scripts, or other exam text.
-Users should study from legally obtained copies of the papers.
+The repository ships **study data only**: target words, meanings, locations,
+quiz options, and single-sentence context excerpts for the target words.
+It does **not** ship full CET-4 reading passages, listening scripts, or complete
+papers. Users should study from legally obtained copies of the papers.
 
 ## License
 

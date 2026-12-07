@@ -28,15 +28,21 @@ Generated CET-4 vocabulary quiz data.
 
 ## Sentence data
 
-`sentence` and `sentenceZh` are optional. They are currently populated for
-**2026-06-3** (42 reading items); other sets fall back to word-only mode until
-the same extraction/translation pipeline is run for them.
+`sentence` and `sentenceZh` are optional. They are populated for **732 of 737**
+reading items across all 18 papers. Each sentence is the single exam sentence
+containing the target word, with cloze blanks filled from the paper's word bank,
+plus a Chinese translation.
+
+The remaining 5 items are words that appear only in the word bank and never in
+the passage, so there is no exam sentence to show. Translation-prompt items have
+no sentence by design.
 
 ## Sources
 
 - Word meanings: CET-4 syllabus word list (`mahavivo/english-wordlists`, `CET4_edited.txt`).
-- Paper selection and locations: 2023.12–2026.06 CET-4 papers, used only to derive word lists.
-- No exam passages, listening scripts, or other long excerpts are stored in this repository.
+- Paper selection, locations, and example sentences: 2023.12–2026.06 CET-4 papers.
+- The repository stores only individual study sentences, not full passages,
+  listening scripts, or complete papers.
 
 ## Copyright note
 
