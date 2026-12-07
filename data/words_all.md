@@ -37,7 +37,7 @@
 | **make the most of** | phr. | 充分利用 | Section C Passage 1 第4段 |
 | **think twice** | phr. | 三思；慎重考虑 | Section C Passage 1 第5段 |
 | **consistently** | adv. | 一贯地；始终 | Section C Passage 2 第1段 |
-| **largely** | adv. | 主要地；大部分 | Section C Passage 2 第1段 |
+| **largely** | adv. | 主要地；大部分 | Section C Passage 2 第2段 |
 | **determine** | v. | 确定；查明 | Section C Passage 2 第3段 |
 | **be inclined to** | phr. | 倾向于；易于 | Section C Passage 2 第3段 |
 | **exhibit** | v. | 表现出；显示 | Section C Passage 2 第4段 |
@@ -70,7 +70,7 @@
 | **interfere** | v. | 干扰；妨碍 | Section A 第3段 |
 | **boost** | v. | 促进；提高 | Section A 第3段 |
 | **confidence** | n. | 信心；自信 | Section A 第3段 |
-| **recover** | v. | 恢复；康复 | Section A 第4段 |
+| **recover** | v. | 恢复；康复 | Section A 第3段 |
 | **attitude** | n. | 态度；看法 | Section B A段 |
 | **persist** | v. | 持续；坚持 | Section B A段 |
 | **bias** | n. | 偏见；偏向 | Section B A段 |
@@ -118,14 +118,14 @@
 | **diet** | n. | 饮食；日常食物 | Section A 第1段 |
 | **indicator** | n. | 指标；标志 | Section A 第2段 |
 | **stress** | n. | 压力；紧张 | Section A 第2段 |
-| **quantified** | adj. | 量化的；定量化的 | Section A 第3段 |
-| **aspect** | n. | 方面；层面 | Section A 第4段 |
-| **reflect** | v. | 反映；体现 | Section A 第4段 |
+| **quantified** | adj. | 量化的；定量化的 | Section A 第2段 |
+| **aspect** | n. | 方面；层面 | Section A 第3段 |
+| **reflect** | v. | 反映；体现 | Section A 第3段 |
 | **a growing body of** | phr. | 大量的；越来越多的 | Section A 第1段 |
-| **be associated with** | phr. | 与…相关；与…有联系 | Section A 第5段 |
-| **recovery** | n. | 恢复；康复 | Section A 第5段 |
+| **be associated with** | phr. | 与…相关；与…有联系 | Section A 第4段 |
+| **recovery** | n. | 恢复；康复 | Section A 第4段 |
 | **isolation** | n. | 孤立；隔离 | Section A 第5段 |
-| **prior** | adj. | 先前的；较早的 | Section A 第5段 |
+| **prior** | adj. | 先前的；较早的 | Section A 第4段 |
 | **addiction** | n. | 上瘾；沉迷 | Section B A段 |
 | **aggressive** | adj. | 好斗的；侵略性的 | Section B A段 |
 | **provoke** | v. | 引发；激起 | Section B B段 |
@@ -182,7 +182,7 @@
 | **mood** | n. | 情绪；心情 | Section A 第3段 |
 | **contradictory** | adj. | 矛盾的；对立的 | Section A 第3段 |
 | **economist** | n. | 经济学家 | Section B A段 |
-| **decline** | v. | 下降；衰退 | Section B A段 |
+| **decline** | v. | 下降；衰退 | Section B B段 |
 | **stable** | adj. | 稳定的；稳固的 | Section B B段 |
 | **mystery** | n. | 谜；奥秘 | Section B C段 |
 | **on track** | phr. | 步入正轨；有望实现 | Section B C段 |
@@ -290,7 +290,7 @@
 | **paradoxical** | adj. | 自相矛盾的；悖论的 | Section A 第4段 |
 | **identify with** | phr. | 认同；与…有同感 | Section A 第4段 |
 | **pose a threat to** | phr. | 对…构成威胁 | Section A 第4段 |
-| **conflict** | n. | 冲突；矛盾 | Section A 第5段 |
+| **conflict** | n. | 冲突；矛盾 | Section C Passage 2 第3段 |
 | **institution** | n. | 机构；制度 | Section B A段 |
 | **endanger** | v. | 危及；危害 | Section B A段 |
 | **criterion** | n. | 标准；准则 | Section B B段 |
@@ -394,7 +394,7 @@
 | **interact** | v. | 互动；相互作用 | Section A 第1段 |
 | **shift** | v. | 改变；转移 | Section A 第1段 |
 | **frequency** | n. | 频率；频繁程度 | Section A 第1段 |
-| **reveal** | v. | 揭示；显示 | Section A 第2段 |
+| **reveal** | v. | 揭示；显示 | Section A 第1段 |
 | **significant** | adj. | 显著的；重要的 | Section A 第2段 |
 | **critical** | adj. | 关键的；危急的 | Section A 第3段 |
 | **adaptable** | adj. | 可适应的；能适应的 | Section A 第3段 |
@@ -403,7 +403,7 @@
 | **distribution** | n. | 分配；分布 | Section A 第4段 |
 | **innovation** | n. | 创新；革新 | Section B A段 |
 | **awareness** | n. | 意识；认识 | Section B C段 |
-| **harm** | n. | 危害；损害 | Section B C段 |
+| **harm** | n. | 危害；损害 | Section B B段 |
 | **campaigner** | n. | 活动人士；运动参与者 | Section B C段 |
 | **fossil fuel** | n. | 化石燃料 | Section B C段 |
 | **single-use** | adj. | 一次性的；单次使用的 | Section B C段 |
@@ -723,11 +723,11 @@
 | **fair** | a. | 合理的；公平的 | Section A 第1段 |
 | **confusion** | n. | 困惑；混乱 | Section A 第3段 |
 | **confirm** | v. | 证实；确认 | Section A 第3段 |
-| **phenomenon** | n. | 现象 | Section A 第3段 |
-| **rarely** | ad. | 很少；罕见地 | Section A 第3段 |
-| **diagnose** | v. | 诊断；判断 | Section A 第4段 |
-| **symptom** | n. | 症状；征兆 | Section A 第4段 |
-| **manageable** | a. | 可控制的；易处理的 | Section A 第4段 |
+| **phenomenon** | n. | 现象 | Section A 第4段 |
+| **rarely** | ad. | 很少；罕见地 | Section A 第4段 |
+| **diagnose** | v. | 诊断；判断 | Section A 第5段 |
+| **symptom** | n. | 症状；征兆 | Section A 第5段 |
+| **manageable** | a. | 可控制的；易处理的 | Section A 第5段 |
 | **achievement** | n. | 成就；成绩 | Section B A段 |
 | **convinced** | a. | 确信的；被说服的 | Section B B段 |
 | **aptitude** | n. | 天资；才能 | Section B C段 |
@@ -784,7 +784,7 @@
 | **citizen** | n. | 公民；市民 | Section A 第3段 |
 | **concern** | n. | 担忧；关切 | Section A 第3段 |
 | **ageism** | n. | 年龄歧视 | Section B A段 |
-| **lay off** | phr. | 解雇；裁员 | Section B A段 |
+| **lay off** | phr. | 解雇；裁员 | Section B 第37题 |
 | **bulk** | n. | 大部分；主体 | Section B A段 |
 | **reluctant** | a. | 不情愿的；勉强的 | Section B A段 |
 | **nonprofit** | a. | 非营利的 | Section B B段 |
@@ -861,7 +861,7 @@
 | **pesticide** | n. | 杀虫剂；农药 | Section C Passage 1 第5段 |
 | **contamination** | n. | 污染；弄脏 | Section C Passage 1 第8段 |
 | **controversial** | a. | 有争议的 | Section C Passage 1 第8段 |
-| **advocate** | n. | 拥护者；提倡者 | Section C Passage 1 第11段 |
+| **advocate** | n. | 拥护者；提倡者 | Section C Passage 1 第12段 |
 | **fundamentally** | ad. | 根本上；本质上 | Section C Passage 2 第1段 |
 | **generous** | a. | 慷慨的；大方的 | Section C Passage 2 第1段 |
 | **tendency** | n. | 倾向；趋势 | Section C Passage 2 第1段 |
@@ -870,7 +870,7 @@
 | **advantageous** | a. | 有利的；有益的 | Section C Passage 2 第3段 |
 | **short-lived** | a. | 短暂的；昙花一现的 | Section C Passage 2 第3段 |
 | **altruistic** | a. | 利他的；无私的 | Section C Passage 2 第5段 |
-| **unattainable** | a. | 无法达到的；难以实现的 | Section C Passage 2 第7段 |
+| **unattainable** | a. | 无法达到的；难以实现的 | Section C Passage 2 第6段 |
 | **proverb** | n. | 谚语；格言 | Part IV Translation 主题词 |
 | **impart** | v. | 传授；传递 | Part IV Translation 主题词 |
 | **principle** | n. | 原则；道理 | Part IV Translation 主题词 |
@@ -947,7 +947,7 @@
 | **processed** | a. | 加工过的；经过处理的 | Section A 第2段 |
 | **intense** | a. | 强烈的；剧烈的 | Section A 第4段 |
 | **addictive** | a. | 使人上瘾的；成瘾的 | Section A 第5段 |
-| **coping strategy** | n. | 应对策略 | Section A 第7段 |
+| **coping strategy** | n. | 应对策略 | Section A 第5段 |
 | **unavoidable** | a. | 不可避免的 | Section B A段 |
 | **candidate** | n. | 候选人；求职者 | Section B A段 |
 | **screening** | n. | 筛选；初步审查 | Section B A段 |
@@ -978,7 +978,7 @@
 | **reciprocal** | a. | 相互的；互惠的 | Section C Passage 2 第2段 |
 | **accurate** | a. | 准确的；精确的 | Section C Passage 2 第2段 |
 | **one-sided** | a. | 单方面的；片面的 | Section C Passage 2 第2段 |
-| **tendency** | n. | 倾向；趋势 | Section C Passage 2 第3段 |
+| **tendency** | n. | 倾向；趋势 | Section C Passage 2 第2段 |
 | **erroneously** | ad. | 错误地；不正确地 | Section C Passage 2 第3段 |
 | **complaint** | n. | 投诉；抱怨 | Section C Passage 2 第5段 |
 | **gift** | n. | 礼物；赠品 | Part IV Translation 主题词 |
