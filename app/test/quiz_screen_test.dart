@@ -17,6 +17,8 @@ void main() {
       answerIndex: 1,
       location: 'Section B D段',
       source: 'reading',
+      sentence: 'The novel idea was welcomed by everyone.',
+      sentenceZh: '这个新颖的想法受到了大家的欢迎。',
     );
     const paper = Paper(
       id: 'test-paper',
@@ -36,10 +38,13 @@ void main() {
     );
 
     expect(find.text('novel'), findsOneWidget);
+    expect(find.text('原文例句'), findsOneWidget);
     await tester.tap(find.text('新颖的；新奇的'));
     await tester.pumpAndSettle();
 
     expect(find.text('回答正确'), findsOneWidget);
+    expect(find.text('句子翻译'), findsOneWidget);
+    expect(find.text('这个新颖的想法受到了大家的欢迎。'), findsOneWidget);
     expect(find.text('查看结果'), findsOneWidget);
   });
 

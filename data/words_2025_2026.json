@@ -6066,7 +6066,9 @@
           ],
           "answerIndex": 2,
           "location": "Section A 第1段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Junk-food lovers who try to cut back on fries or chocolate may experience symptoms similar to drug withdrawal, a new study suggests.",
+          "sentenceZh": "一项新研究表明，试图减少薯条或巧克力摄入量的垃圾食品爱好者可能会出现类似于戒毒的症状。"
         },
         {
           "id": "2026-06-3-002",
@@ -6081,7 +6083,9 @@
           ],
           "answerIndex": 2,
           "location": "Section A 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Researchers found that people attempting to cut down on eating highly processed foods experience some of the same physical and psychological symptoms—such as mood swings, anxiety, headaches and poor sleep—as those quitting smoking cigarettes or using drugs, according to the study.",
+          "sentenceZh": "研究发现，试图减少高加工食品摄入的人，会经历一些与戒烟或吸毒者相同的生理和心理症状，例如情绪波动、焦虑、头痛和睡眠不佳。"
         },
         {
           "id": "2026-06-3-003",
@@ -6096,7 +6100,9 @@
           ],
           "answerIndex": 1,
           "location": "Section A 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Researchers found that people attempting to cut down on eating highly processed foods experience some of the same physical and psychological symptoms—such as mood swings, anxiety, headaches and poor sleep—as those quitting smoking cigarettes or using drugs, according to the study.",
+          "sentenceZh": "研究发现，试图减少高加工食品摄入的人，会经历一些与戒烟或吸毒者相同的生理和心理症状，例如情绪波动、焦虑、头痛和睡眠不佳。"
         },
         {
           "id": "2026-06-3-004",
@@ -6111,7 +6117,9 @@
           ],
           "answerIndex": 3,
           "location": "Section A 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Researchers found that people attempting to cut down on eating highly processed foods experience some of the same physical and psychological symptoms—such as mood swings, anxiety, headaches and poor sleep—as those quitting smoking cigarettes or using drugs, according to the study.",
+          "sentenceZh": "研究发现，试图减少高加工食品摄入的人，会经历一些与戒烟或吸毒者相同的生理和心理症状，例如情绪波动、焦虑、头痛和睡眠不佳。"
         },
         {
           "id": "2026-06-3-005",
@@ -6126,7 +6134,9 @@
           ],
           "answerIndex": 2,
           "location": "Section A 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Researchers found that people attempting to cut down on eating highly processed foods experience some of the same physical and psychological symptoms—such as mood swings, anxiety, headaches and poor sleep—as those quitting smoking cigarettes or using drugs, according to the study.",
+          "sentenceZh": "研究发现，试图减少高加工食品摄入的人，会经历一些与戒烟或吸毒者相同的生理和心理症状，例如情绪波动、焦虑、头痛和睡眠不佳。"
         },
         {
           "id": "2026-06-3-006",
@@ -6141,7 +6151,9 @@
           ],
           "answerIndex": 1,
           "location": "Section A 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Researchers found that people attempting to cut down on eating highly processed foods experience some of the same physical and psychological symptoms—such as mood swings, anxiety, headaches and poor sleep—as those quitting smoking cigarettes or using drugs, according to the study.",
+          "sentenceZh": "研究发现，试图减少高加工食品摄入的人，会经历一些与戒烟或吸毒者相同的生理和心理症状，例如情绪波动、焦虑、头痛和睡眠不佳。"
         },
         {
           "id": "2026-06-3-007",
@@ -6156,7 +6168,9 @@
           ],
           "answerIndex": 3,
           "location": "Section A 第4段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Based on the participants' self-reported symptoms, withdrawal symptoms were significantly more intense between the second and fifth days after attempting to reduce junk-food consumption, which parallels the time span people live through during drug withdrawal.",
+          "sentenceZh": "根据参与者自我报告的症状，在尝试减少垃圾食品摄入后的第二至第五天，戒断症状会明显加重，这与人们在戒毒期间经历的时间跨度相似。"
         },
         {
           "id": "2026-06-3-008",
@@ -6171,7 +6185,9 @@
           ],
           "answerIndex": 1,
           "location": "Section A 第5段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "The idea that food may be addictive after \"heavy\" use by some individuals is a controversial subject, Schulte said.",
+          "sentenceZh": "Schulte表示，食物在部分人“大量”食用后可能上瘾，这是一个有争议的话题。"
         },
         {
           "id": "2026-06-3-009",
@@ -6185,8 +6201,10 @@
             "处理方式"
           ],
           "answerIndex": 1,
-          "location": "Section A 第6段",
-          "source": "reading"
+          "location": "Section A 第7段",
+          "source": "reading",
+          "sentence": "Raising awareness that people may experience irritability(烦躁) or headaches when cutting down on junk food can help individuals prepare coping strategies in advance, Schulte noted.",
+          "sentenceZh": "Schulte指出，提醒人们在减少垃圾食品摄入时可能出现烦躁或头痛，有助于个人提前制定应对策略。"
         },
         {
           "id": "2026-06-3-010",
@@ -6201,7 +6219,9 @@
           ],
           "answerIndex": 1,
           "location": "Section B A段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "These days, phone interviews are an unavoidable part of the job interview process, and for good reason: They save time and effort.",
+          "sentenceZh": "如今，电话面试是求职面试过程中不可避免的环节，而且有充分的理由：电话面试可以节省时间和精力。"
         },
         {
           "id": "2026-06-3-011",
@@ -6216,7 +6236,9 @@
           ],
           "answerIndex": 0,
           "location": "Section B A段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "But that doesn't mean that phone calls require zero energy on the part of the candidate.",
+          "sentenceZh": "但这并不意味着候选人打这类电话完全不需要投入精力。"
         },
         {
           "id": "2026-06-3-012",
@@ -6231,7 +6253,9 @@
           ],
           "answerIndex": 1,
           "location": "Section B A段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Many companies treat phone screening as the official first round of the hiring process.",
+          "sentenceZh": "许多公司将电话筛选视为招聘流程的正式第一轮。"
         },
         {
           "id": "2026-06-3-013",
@@ -6246,7 +6270,9 @@
           ],
           "answerIndex": 2,
           "location": "Section B A段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Many companies treat phone screening as the official first round of the hiring process.",
+          "sentenceZh": "许多公司将电话筛选视为招聘流程的正式第一轮。"
         },
         {
           "id": "2026-06-3-014",
@@ -6261,7 +6287,9 @@
           ],
           "answerIndex": 1,
           "location": "Section B C段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "It might be tempting to cross something off your to-do list while on a phone interview, but recruiters and hiring managers can easily tell if your attention is elsewhere.",
+          "sentenceZh": "在电话面试时，您可能会忍不住想把待办事项清单上的某项任务划掉，但招聘人员和招聘经理很容易就能看出您的注意力是否在别处。"
         },
         {
           "id": "2026-06-3-015",
@@ -6276,7 +6304,9 @@
           ],
           "answerIndex": 0,
           "location": "Section B C段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "It might be tempting to cross something off your to-do list while on a phone interview, but recruiters and hiring managers can easily tell if your attention is elsewhere.",
+          "sentenceZh": "在电话面试时，您可能会忍不住想把待办事项清单上的某项划掉，但招聘人员和招聘经理很容易就能看出您的注意力是否在别处。"
         },
         {
           "id": "2026-06-3-016",
@@ -6291,11 +6321,13 @@
           ],
           "answerIndex": 0,
           "location": "Section B C段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Many interviewers are annoyed to see people who decide to multitask while on the phone interview.",
+          "sentenceZh": "许多面试官看到有人在电话面试时一心多用，会感到很恼火。"
         },
         {
           "id": "2026-06-3-017",
-          "word": "reflect on",
+          "word": "reflect well on",
           "pos": "phr.",
           "correct": "给…留下（好/坏）印象；对…有利",
           "options": [
@@ -6306,7 +6338,9 @@
           ],
           "answerIndex": 1,
           "location": "Section B C段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Needless to say, this doesn't reflect well on your level of interest in the position you're interviewing for.",
+          "sentenceZh": "不用说，这并不能很好地反映您对正在面试的职位的兴趣程度。"
         },
         {
           "id": "2026-06-3-018",
@@ -6321,7 +6355,9 @@
           ],
           "answerIndex": 0,
           "location": "Section B D段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "\"Chances are if a candidate is participating in a phone interview, this is the first time they have talked with the company, and the first call isn't the appropriate time to talk about 'what's in it for you,'\" says Justina Strnad, the Talent Acquisition Manager for Shiftgig.",
+          "sentenceZh": "Shiftgig的人才招聘经理Justina Strnad表示：“如果候选人正在参加电话面试，很可能这是他们第一次与公司沟通，而第一次通话并不是谈论‘您能从中得到什么’的合适时机。”"
         },
         {
           "id": "2026-06-3-019",
@@ -6336,7 +6372,9 @@
           ],
           "answerIndex": 1,
           "location": "Section B D段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "\"Trust me, if you are a great candidate and make it to the next step, the hiring team is going to be very transparent about what's in it for you later on.\"",
+          "sentenceZh": "“相信我，如果你是一位优秀的候选人并进入下一轮，招聘团队之后会非常坦诚地告诉你你能从中得到什么。”"
         },
         {
           "id": "2026-06-3-020",
@@ -6351,7 +6389,9 @@
           ],
           "answerIndex": 3,
           "location": "Section B E段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "\"After wrapping up a phone interview, it is typical that the interviewer will ask the candidate if they have any questions.",
+          "sentenceZh": "“结束电话面试后，面试官通常会询问候选人是否有任何问题。”"
         },
         {
           "id": "2026-06-3-021",
@@ -6366,7 +6406,9 @@
           ],
           "answerIndex": 3,
           "location": "Section B F段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "\"While this bothers me personally, it's also indicative of someone who isn't very detail-oriented,\" she explains.",
+          "sentenceZh": "“虽然这让我个人感到困扰，但也表明这个人不太注重细节。”她解释道。"
         },
         {
           "id": "2026-06-3-022",
@@ -6381,7 +6423,9 @@
           ],
           "answerIndex": 1,
           "location": "Section B K段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "He recommends practicing answers to questions you know will be asked ahead of time in order to be clear on what you're going to say.",
+          "sentenceZh": "他建议您提前练习回答您知道会问到的问题，以便清楚自己要说什么。"
         },
         {
           "id": "2026-06-3-023",
@@ -6396,7 +6440,9 @@
           ],
           "answerIndex": 3,
           "location": "Section B H段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "You might be eager to get your point across or talk about your experience, but interrupting the interviewer is awkward and rude.",
+          "sentenceZh": "您可能急于表达自己的观点或谈论自己的经历，但打断面试官既尴尬又无礼。"
         },
         {
           "id": "2026-06-3-024",
@@ -6411,7 +6457,9 @@
           ],
           "answerIndex": 3,
           "location": "Section B K段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "\"The key to success during a phone interview is clear and concise answers,\" says Dardis.",
+          "sentenceZh": "“电话面试成功的关键在于回答清晰简洁，”Dardis 表示。"
         },
         {
           "id": "2026-06-3-025",
@@ -6426,7 +6474,9 @@
           ],
           "answerIndex": 1,
           "location": "Section C Passage 1 第1段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Disgust is a universal human emotion.",
+          "sentenceZh": "厌恶是一种普遍的人类情绪。"
         },
         {
           "id": "2026-06-3-026",
@@ -6441,7 +6491,9 @@
           ],
           "answerIndex": 2,
           "location": "Section C Passage 1 第1段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Disgust is a universal human emotion.",
+          "sentenceZh": "厌恶是一种普遍的人类情绪。"
         },
         {
           "id": "2026-06-3-027",
@@ -6456,7 +6508,9 @@
           ],
           "answerIndex": 2,
           "location": "Section C Passage 1 第1段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Children experience physical disgust from a very early age, but do not achieve an understanding of the concept until they are around four years old.",
+          "sentenceZh": "儿童从很小的时候就开始体验生理上的厌恶，但直到大约四岁时才会理解这个概念。"
         },
         {
           "id": "2026-06-3-028",
@@ -6471,7 +6525,9 @@
           ],
           "answerIndex": 2,
           "location": "Section C Passage 1 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Some researchers maintain that there is another type of disgust, called moral disgust, that protects us from engaging in activities that can be perceived as morally wrong.",
+          "sentenceZh": "一些研究人员认为，还有另一种类型的厌恶，称为道德厌恶，它能保护我们不从事可能被视为道德上错误的活动。"
         },
         {
           "id": "2026-06-3-029",
@@ -6486,7 +6542,9 @@
           ],
           "answerIndex": 0,
           "location": "Section C Passage 1 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Some researchers maintain that there is another type of disgust, called moral disgust, that protects us from engaging in activities that can be perceived as morally wrong.",
+          "sentenceZh": "一些研究人员认为，还有另一种类型的厌恶，称为道德厌恶，它能保护我们不从事可能被视为道德上错误的活动。"
         },
         {
           "id": "2026-06-3-030",
@@ -6501,7 +6559,9 @@
           ],
           "answerIndex": 0,
           "location": "Section C Passage 1 第3段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "However, not all academics think that moral disgust really exists.",
+          "sentenceZh": "然而，并非所有学者都认为道德厌恶确实存在。"
         },
         {
           "id": "2026-06-3-031",
@@ -6516,7 +6576,9 @@
           ],
           "answerIndex": 0,
           "location": "Section C Passage 1 第3段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Some say that when we refer to disgust in relation to moral issues, we are using disgust as a metaphor(隐喻), and what we are feeling is in reality anger.",
+          "sentenceZh": "有人说，当我们谈到与道德问题相关的厌恶时，我们是在将厌恶作为一种隐喻，而我们真正感受到的其实是愤怒。"
         },
         {
           "id": "2026-06-3-032",
@@ -6531,7 +6593,9 @@
           ],
           "answerIndex": 3,
           "location": "Section C Passage 1 第4段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "If moral disgust appears quite late in development, it makes sense to think that there is actually a social component to it.",
+          "sentenceZh": "如果道德厌恶在发育过程中出现得相当晚，那么认为它实际上具有社会性因素就说得通了。"
         },
         {
           "id": "2026-06-3-033",
@@ -6546,7 +6610,9 @@
           ],
           "answerIndex": 3,
           "location": "Section C Passage 1 第7段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "When we asked mothers and children to discuss moral issues, such as whether it is OK to play with a child who has stolen someone else's snack, they linked this type of moral wrongdoing with the emotion of anger and not disgust.",
+          "sentenceZh": "当我们让母亲和孩子讨论道德问题时，比如和偷了别人零食的孩子一起玩是否合适，他们把这类道德过失与愤怒而非厌恶联系起来。"
         },
         {
           "id": "2026-06-3-034",
@@ -6561,7 +6627,9 @@
           ],
           "answerIndex": 2,
           "location": "Section C Passage 2 第1段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "After finding out details about a stranger, we mistakenly think that they also know about us.",
+          "sentenceZh": "在了解了陌生人的详细情况后，我们误以为他们也了解我们。"
         },
         {
           "id": "2026-06-3-035",
@@ -6576,7 +6644,9 @@
           ],
           "answerIndex": 1,
           "location": "Section C Passage 2 第1段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "After finding out details about a stranger, we mistakenly think that they also know about us.",
+          "sentenceZh": "在了解了陌生人的详细信息后，我们误以为他们也了解我们。"
         },
         {
           "id": "2026-06-3-036",
@@ -6591,7 +6661,9 @@
           ],
           "answerIndex": 3,
           "location": "Section C Passage 2 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Past research has found that we tend to assume social relationships are reciprocal(相互的).",
+          "sentenceZh": "过去的研究发现，我们倾向于认为社会关系是相互的。"
         },
         {
           "id": "2026-06-3-037",
@@ -6606,7 +6678,9 @@
           ],
           "answerIndex": 2,
           "location": "Section C Passage 2 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Past research has found that we tend to assume social relationships are reciprocal(相互的).",
+          "sentenceZh": "以往的研究发现，我们倾向于认为社会关系是相互的。"
         },
         {
           "id": "2026-06-3-038",
@@ -6621,7 +6695,9 @@
           ],
           "answerIndex": 3,
           "location": "Section C Passage 2 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Most of the time, this assumption is accurate: someone you think of as a friend will usually consider you a friend too.",
+          "sentenceZh": "大多数情况下，这种假设是准确的：您认为的朋友通常也会认为您是朋友。"
         },
         {
           "id": "2026-06-3-039",
@@ -6636,7 +6712,9 @@
           ],
           "answerIndex": 2,
           "location": "Section C Passage 2 第2段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "But sometimes our social ties are more one-sided: for example, you might learn something about a stranger who doesn't know you at all.",
+          "sentenceZh": "但有时我们的社会关系更具单向性：例如，您可能会了解一些关于一个完全不认识您的人的信息。"
         },
         {
           "id": "2026-06-3-040",
@@ -6651,7 +6729,9 @@
           ],
           "answerIndex": 3,
           "location": "Section C Passage 2 第3段",
-          "source": "reading"
+          "source": "reading",
+          "sentence": "Researchers Anuj Shah and Michael LaForest wondered whether our tendency to believe that social ties are reciprocal could lead us to mistakenly feel that a stranger does actually know us.",
+          "sentenceZh": "研究人员Anuj Shah和Michael LaForest想知道，我们倾向于认为社会关系是相互的，这是否会导致我们误以为陌生人真的认识我们。"
         },
         {
           "id": "2026-06-3-041",
@@ -6665,8 +6745,10 @@
             "偏差地"
           ],
           "answerIndex": 2,
-          "location": "Section C Passage 2 第4段",
-          "source": "reading"
+          "location": "Section C Passage 2 第3段",
+          "source": "reading",
+          "sentence": "When we know about strangers, we erroneously think they also know about us.",
+          "sentenceZh": "当我们了解陌生人时，我们会错误地认为他们也了解我们。"
         },
         {
           "id": "2026-06-3-042",
@@ -6680,8 +6762,10 @@
             "怨言；牢骚"
           ],
           "answerIndex": 2,
-          "location": "Section C Passage 2 第6段",
-          "source": "reading"
+          "location": "Section C Passage 2 第5段",
+          "source": "reading",
+          "sentence": "Even more strikingly, the team found that immediately after the leaflet distribution, there were fewer criminal complaints and arrests in the areas around the developments that had received the leaflets than around the control developments.",
+          "sentenceZh": "更引人注目的是，团队发现，在传单分发后，收到传单的小区周边地区的犯罪投诉和逮捕数量比对照小区更少。"
         },
         {
           "id": "2026-06-3-043",
@@ -6696,7 +6780,9 @@
           ],
           "answerIndex": 2,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         },
         {
           "id": "2026-06-3-044",
@@ -6711,7 +6797,9 @@
           ],
           "answerIndex": 3,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         },
         {
           "id": "2026-06-3-045",
@@ -6726,7 +6814,9 @@
           ],
           "answerIndex": 0,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         },
         {
           "id": "2026-06-3-046",
@@ -6741,7 +6831,9 @@
           ],
           "answerIndex": 1,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         },
         {
           "id": "2026-06-3-047",
@@ -6756,7 +6848,9 @@
           ],
           "answerIndex": 2,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         },
         {
           "id": "2026-06-3-048",
@@ -6771,7 +6865,9 @@
           ],
           "answerIndex": 2,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         },
         {
           "id": "2026-06-3-049",
@@ -6786,7 +6882,9 @@
           ],
           "answerIndex": 1,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         },
         {
           "id": "2026-06-3-050",
@@ -6801,7 +6899,9 @@
           ],
           "answerIndex": 3,
           "location": "Part IV Translation 主题词",
-          "source": "translation"
+          "source": "translation",
+          "sentence": "",
+          "sentenceZh": ""
         }
       ]
     }

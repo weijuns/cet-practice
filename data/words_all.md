@@ -947,7 +947,7 @@
 | **processed** | a. | 加工过的；经过处理的 | Section A 第2段 |
 | **intense** | a. | 强烈的；剧烈的 | Section A 第4段 |
 | **addictive** | a. | 使人上瘾的；成瘾的 | Section A 第5段 |
-| **coping strategy** | n. | 应对策略 | Section A 第6段 |
+| **coping strategy** | n. | 应对策略 | Section A 第7段 |
 | **unavoidable** | a. | 不可避免的 | Section B A段 |
 | **candidate** | n. | 候选人；求职者 | Section B A段 |
 | **screening** | n. | 筛选；初步审查 | Section B A段 |
@@ -955,7 +955,7 @@
 | **tempt** | v. | 诱惑；引诱 | Section B C段 |
 | **cross off** | phr. | 从名单上划掉 | Section B C段 |
 | **multitask** | v. | 同时处理多项任务 | Section B C段 |
-| **reflect on** | phr. | 给…留下（好/坏）印象；对…有利 | Section B C段 |
+| **reflect well on** | phr. | 给…留下（好/坏）印象；对…有利 | Section B C段 |
 | **appropriate** | a. | 合适的；恰当的 | Section B D段 |
 | **transparent** | a. | 透明的；坦诚的 | Section B D段 |
 | **wrap up** | phr. | 结束；完成 | Section B E段 |
@@ -979,8 +979,8 @@
 | **accurate** | a. | 准确的；精确的 | Section C Passage 2 第2段 |
 | **one-sided** | a. | 单方面的；片面的 | Section C Passage 2 第2段 |
 | **tendency** | n. | 倾向；趋势 | Section C Passage 2 第3段 |
-| **erroneously** | ad. | 错误地；不正确地 | Section C Passage 2 第4段 |
-| **complaint** | n. | 投诉；抱怨 | Section C Passage 2 第6段 |
+| **erroneously** | ad. | 错误地；不正确地 | Section C Passage 2 第3段 |
+| **complaint** | n. | 投诉；抱怨 | Section C Passage 2 第5段 |
 | **gift** | n. | 礼物；赠品 | Part IV Translation 主题词 |
 | **etiquette** | n. | 礼仪；礼节 | Part IV Translation 主题词 |
 | **express** | v. | 表达；表示 | Part IV Translation 主题词 |

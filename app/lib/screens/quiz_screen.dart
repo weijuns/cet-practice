@@ -446,6 +446,10 @@ class _QuizScreenState extends State<QuizScreen> {
               ),
             ),
           ],
+          if (item.sentence.isNotEmpty) ...<Widget>[
+            const SizedBox(height: 20),
+            _SentenceCard(item: item, showTranslation: _answered),
+          ],
           const SizedBox(height: 24),
           const Divider(),
           const SizedBox(height: 18),
@@ -764,6 +768,7 @@ class _QuizScreenState extends State<QuizScreen> {
 }
 
 class _QuestionMapSheet extends StatelessWidget {
+
   const _QuestionMapSheet({
     required this.items,
     required this.answers,
@@ -871,4 +876,141 @@ class _QuestionMapSheet extends StatelessWidget {
       ),
     );
   }
+}
+
+class _SentenceCard extends StatelessWidget {
+  const _SentenceCard({
+    required this.item,
+    required this.showTranslation,
+  });
+
+  final WordItem item;
+  final bool showTranslation;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(14, 12, 14, 13),
+      decoration: BoxDecoration(
+        color: AppColors.primaryMist,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: const Color(0xFFE0E9FF)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          const Row(
+            children: <Widget>[
+              Icon(
+                Icons.format_quote_rounded,
+                size: 14,
+                color: AppColors.primary,
+              ),
+              SizedBox(width: 5),
+              Text(
+                '原文例句',
+                style: TextStyle(
+                  color: AppColors.primary,
+                  fontSize: 10.5,
+                  fontWeight: FontWeight.w600,
+                  height: 1.2,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 7),
+          Text.rich(
+            TextSpan(
+              children: _sentenceSpans(item.sentence, item.word),
+            ),
+            style: const TextStyle(
+              color: AppColors.inkSoft,
+              fontSize: 13,
+              height: 1.65,
+            ),
+          ),
+          if (showTranslation && item.sentenceZh.isNotEmpty) ...<Widget>[
+            const SizedBox(height: 10),
+            const Divider(height: 1, color: Color(0xFFDCE7FF)),
+            const SizedBox(height: 9),
+            const Text(
+              '句子翻译',
+              style: TextStyle(
+                color: AppColors.primary,
+                fontSize: 10.5,
+                fontWeight: FontWeight.w600,
+                height: 1.2,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              item.sentenceZh,
+              style: const TextStyle(
+                color: AppColors.inkSoft,
+                fontSize: 12.5,
+                height: 1.65,
+              ),
+            ),
+          ],
+          if (item.location.isNotEmpty) ...<Widget>[
+            const SizedBox(height: 8),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                const Padding(
+                  padding: EdgeInsets.only(top: 1),
+                  child: Icon(
+                    Icons.place_outlined,
+                    size: 13,
+                    color: AppColors.muted,
+                  ),
+                ),
+                const SizedBox(width: 4),
+                Expanded(
+                  child: Text(
+                    '${item.sourceLabel} · ${item.location}',
+                    style: const TextStyle(
+                      color: AppColors.muted,
+                      fontSize: 10.5,
+                      height: 1.4,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+List<TextSpan> _sentenceSpans(String sentence, String word) {
+  final String cleaned = word.trim();
+  final List<String> candidates = <String>[];
+  if (cleaned.isNotEmpty) {
+    candidates.add(cleaned);
+    final String first = cleaned.split(RegExp(r'\s+')).first;
+    if (first != cleaned) candidates.add(first);
+  }
+
+  final String lowerSentence = sentence.toLowerCase();
+  for (final String candidate in candidates) {
+    final int index = lowerSentence.indexOf(candidate.toLowerCase());
+    if (index >= 0) {
+      return <TextSpan>[
+        TextSpan(text: sentence.substring(0, index)),
+        TextSpan(
+          text: sentence.substring(index, index + candidate.length),
+          style: const TextStyle(
+            color: AppColors.primaryDeep,
+            fontWeight: FontWeight.w800,
+          ),
+        ),
+        TextSpan(text: sentence.substring(index + candidate.length)),
+      ];
+    }
+  }
+  return <TextSpan>[TextSpan(text: sentence)];
 }

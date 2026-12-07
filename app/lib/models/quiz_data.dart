@@ -92,6 +92,8 @@ class WordItem {
     required this.answerIndex,
     required this.location,
     required this.source,
+    this.sentence = '',
+    this.sentenceZh = '',
   });
 
   final String id;
@@ -102,6 +104,8 @@ class WordItem {
   final int answerIndex;
   final String location;
   final String source;
+  final String sentence;
+  final String sentenceZh;
 
   factory WordItem.fromJson(
     Map<String, dynamic> json, {
@@ -138,6 +142,8 @@ class WordItem {
       answerIndex: answerIndex,
       location: _optionalString(json, 'location'),
       source: _optionalString(json, 'source'),
+      sentence: _optionalString(json, 'sentence'),
+      sentenceZh: _optionalString(json, 'sentenceZh'),
     );
   }
 

@@ -20,9 +20,17 @@ Generated CET-4 vocabulary quiz data.
   "options": ["放弃；抛弃", "采用；采纳", "调整；适应", "申请；请求"],
   "answerIndex": 0,
   "location": "Section C Passage 1 第2段",
-  "source": "reading"
+  "source": "reading",
+  "sentence": "Example sentence containing the target word.",
+  "sentenceZh": "包含该词的例句翻译。"
 }
 ```
+
+## Sentence data
+
+`sentence` and `sentenceZh` are optional. They are currently populated for
+**2026-06-3** (42 reading items); other sets fall back to word-only mode until
+the same extraction/translation pipeline is run for them.
 
 ## Sources
 

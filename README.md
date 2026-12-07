@@ -8,6 +8,7 @@ A local-first CET-4 vocabulary quiz app built with Flutter.
 
 - Cover the last three years of CET-4 papers: **2023.12 – 2026.06**, 3 sets per session, **18 sets**.
 - Each set has **50 key words/phrases** selected from the reading sections plus the translation prompt.
+- Each reading item can show the **exam sentence** where it appears, with the target word highlighted, plus a Chinese translation after answering.
 - Quiz format: one English word/phrase + **four Chinese options**; three are near-synonym/confusable translations, one is correct.
 - No audio at this stage.
 - UI: FlClash-inspired blue/white Material 3, no dynamic color.
